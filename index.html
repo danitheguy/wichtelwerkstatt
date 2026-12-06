@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wichtelwerkstatt">
+<meta name="theme-color" content="#14224a">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Wichtelwerkstatt – Das große Zahlenabenteuer</title>
+<style>
+:root{--ink:#1d2340;--card:#fffdf8;--red:#d7263d;--green:#2e8b57;--gold:#ffcf3f;--blue:#2f7fd1;--accent:#d7263d;--bg1:#14224a;--bg2:#2b4a7a;
+--fs:clamp(18px,2.2vw,24px);--big:clamp(28px,4.2vw,48px);--r:22px;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg1);color:var(--ink);font-family:"SF Pro Rounded",ui-rounded,"Nunito","Varela Round",-apple-system,system-ui,sans-serif;font-size:var(--fs);-webkit-text-size-adjust:100%;touch-action:manipulation;overscroll-behavior:none}
+body{-webkit-user-select:none;user-select:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+#app{position:relative;z-index:1;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.screen{flex:1;display:flex;flex-direction:column;min-height:100%;background:linear-gradient(180deg,var(--bg1),var(--bg2));transition:background .6s}
+.theme-w0{--bg1:#5b1f17;--bg2:#a5482c;--accent:#d7263d}
+.theme-w1{--bg1:#2a6fb0;--bg2:#bfe3ff;--accent:#2f7fd1}
+.theme-w2{--bg1:#0f3b27;--bg2:#3f7a4c;--accent:#b8732c}
+.theme-w3{--bg1:#0b0820;--bg2:#3a2a7a;--accent:#c9a000}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.flake{position:absolute;top:-30px;color:#fff;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(30px,110vh,0) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.flake{display:none}*{animation-duration:.01s!important}}
+/* Kopfleiste */
+.bar{display:flex;align-items:center;gap:12px;padding:10px 14px;color:#fff}
+.bar .title{flex:1;font-weight:800;font-size:clamp(20px,2.6vw,30px);text-shadow:0 2px 0 rgba(0,0,0,.25);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{min-width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.18);font-size:28px;color:#fff;display:flex;align-items:center;justify-content:center;padding:0 12px}
+.ib:active{transform:scale(.94)}
+.starcount{background:rgba(0,0,0,.25);border-radius:30px;padding:8px 16px;font-weight:800;font-size:clamp(20px,2.4vw,28px);white-space:nowrap}
+/* Wichtel */
+.wichtel{width:clamp(90px,12vw,150px);height:auto;flex:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
+.bob{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}
+.jump{animation:jump .7s ease}
+@keyframes jump{30%{transform:translateY(-28px) scale(1.05)}60%{transform:translateY(0)}80%{transform:translateY(-8px)}}
+.shake{animation:shake .5s}
+@keyframes shake{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.guide{display:flex;align-items:flex-end;gap:10px}
+.bubble{position:relative;background:#fff;border-radius:24px;padding:14px 18px;line-height:1.35;box-shadow:0 6px 0 rgba(0,0,0,.12);font-size:clamp(17px,2vw,22px);max-width:640px}
+.bubble:before{content:"";position:absolute;left:-12px;bottom:22px;border:12px solid transparent;border-right-color:#fff;border-left:0}
+.bubble.good{background:#e7ffe9}.bubble.good:before{border-right-color:#e7ffe9}
+.bubble.warn{background:#fff6dc}.bubble.warn:before{border-right-color:#fff6dc}
+/* Hub */
+.hubtop{display:flex;align-items:flex-end;gap:12px;padding:6px 18px}
+.worlds{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:14px 18px}
+@media (min-width:1000px) and (orientation:landscape){.worlds{grid-template-columns:repeat(4,1fr)}}
+.wcard{position:relative;border-radius:var(--r);padding:16px;min-height:170px;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 8px 0 rgba(0,0,0,.25);overflow:hidden}
+.wcard:active{transform:translateY(3px);box-shadow:0 5px 0 rgba(0,0,0,.25)}
+.wcard .big{font-size:52px;line-height:1}
+.wcard .nm{font-weight:800;font-size:clamp(20px,2.4vw,28px)}
+.wcard .sub{opacity:.9;font-size:16px}
+.wcard.locked{filter:grayscale(.75) brightness(.8)}
+.wcard .lock{position:absolute;right:12px;top:10px;font-size:34px}
+.pbar{height:12px;border-radius:8px;background:rgba(255,255,255,.3);overflow:hidden;margin-top:8px}
+.pbar i{display:block;height:100%;background:var(--gold);border-radius:8px}
+.wc0{background:linear-gradient(150deg,#c0392b,#6e2316)}.wc1{background:linear-gradient(150deg,#55a8ec,#1d5c99)}
+.wc2{background:linear-gradient(150deg,#3f8f5a,#173f2a)}.wc3{background:linear-gradient(150deg,#5a43b8,#160f3d)}
+.hubbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:6px 18px 24px}
+.btn{min-height:64px;border-radius:20px;padding:12px 20px;font-weight:800;background:#fff;box-shadow:0 6px 0 rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.btn.primary{background:var(--green);color:#fff}
+.btn.red{background:var(--red);color:#fff}
+.btn.gold{background:var(--gold)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btn.small{min-height:52px;font-size:18px;padding:8px 14px}
+/* Weltkarte */
+.path{flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;padding:16px 18px 28px;align-content:start}
+.mnode{background:rgba(255,255,255,.95);border-radius:var(--r);padding:14px;min-height:130px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;box-shadow:0 6px 0 rgba(0,0,0,.2);text-align:left}
+.mnode .ic{font-size:40px}.mnode .t{font-weight:800}.mnode .st{font-size:24px;letter-spacing:2px}
+.mnode.locked{opacity:.55}.mnode.next{outline:5px solid var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{outline-color:#fff3b0}}
+.mnode.boss{background:linear-gradient(150deg,#fff6d0,#ffe08a)}
+/* Spielbildschirm */
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;color:#fff}
+.prog{flex:1;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.prog span{font-size:clamp(18px,2.4vw,28px);opacity:.35;transition:.3s}
+.prog span.done{opacity:1}.prog span.cur{opacity:1;transform:scale(1.25)}
+.playgrid{flex:1;display:grid;grid-template-columns:minmax(220px,30%) 1fr;gap:14px;padding:6px 14px;min-height:0}
+.playgrid .guide{flex-direction:column;align-items:flex-start;justify-content:flex-end}
+.playgrid .guide .bubble:before{left:30px;bottom:-12px;border:12px solid transparent;border-top-color:#fff;border-bottom:0}
+.playgrid .guide .bubble.good:before{border-top-color:#e7ffe9;border-right-color:transparent}
+.playgrid .guide .bubble.warn:before{border-top-color:#fff6dc;border-right-color:transparent}
+.playgrid .bubble:before{border-right-color:transparent}
+@media (orientation:portrait){.playgrid{grid-template-columns:1fr;grid-template-rows:auto 1fr}.playgrid .guide{flex-direction:row;align-items:flex-end}.playgrid .guide .bubble:before{left:-12px;bottom:22px;border:12px solid transparent;border-right-color:#fff;border-left:0}
+.playgrid .guide .bubble.good:before{border-right-color:#e7ffe9;border-top-color:transparent}.playgrid .guide .bubble.warn:before{border-right-color:#fff6dc;border-top-color:transparent}}
+.card{background:var(--card);border-radius:28px;padding:18px;box-shadow:0 8px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;gap:14px;overflow:auto}
+.prompt{font-weight:800;font-size:clamp(20px,2.5vw,30px);line-height:1.25}
+.answerzone{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;justify-content:center}
+.visual{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px}
+.gift{position:relative;background:linear-gradient(160deg,#e74c3c,#a93226);color:#fff;border-radius:18px;padding:30px 24px 18px;min-width:220px;max-width:100%;text-align:center;box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.gift:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:18px;margin-left:-9px;background:#ffd54a;opacity:.85}
+.gift:after{content:"🎀";position:absolute;top:-26px;left:50%;transform:translateX(-50%);font-size:40px}
+.gift .lbl{position:relative;z-index:1;background:#fffdf3;color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:800;font-size:clamp(20px,2.6vw,30px);overflow-wrap:anywhere;hyphens:manual}
+.gift .lbl.wrong{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px;color:#888}
+.bignum{font-weight:900;font-size:var(--big);letter-spacing:1px;background:#fff;border-radius:18px;padding:8px 20px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.08)}
+.bignum .hl{color:#fff;background:var(--accent);border-radius:10px;padding:0 6px;animation:glow 1.4s infinite}
+@keyframes glow{50%{box-shadow:0 0 18px var(--gold)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chip{background:#eef4ff;border:3px solid #c9dafc;border-radius:16px;padding:8px 14px;font-weight:800;font-size:clamp(20px,2.4vw,28px)}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%}
+.opt{min-height:84px;border-radius:20px;background:#fff;border:4px solid #dfe6f3;font-weight:900;font-size:clamp(24px,3.2vw,38px);box-shadow:0 6px 0 #c5cfe2;padding:8px}
+.opt:active{transform:translateY(3px);box-shadow:0 3px 0 #c5cfe2}
+.opt.wrong{opacity:.35;pointer-events:none;text-decoration:line-through}
+.opt.right{background:#d9ffe0;border-color:#3cb371}
+.opt.giftopt{background:linear-gradient(160deg,#fff,#fff3f3);border-color:#f4b6b6}
+/* Ziffernblock */
+.pad{display:grid;grid-template-columns:repeat(3,clamp(68px,8vw,92px));gap:10px}
+.pad button{height:clamp(62px,7vw,80px);border-radius:18px;background:#fff;border:3px solid #dfe6f3;box-shadow:0 5px 0 #c5cfe2;font-size:clamp(28px,3.2vw,38px);font-weight:900}
+.pad button:active{transform:translateY(3px);box-shadow:0 2px 0 #c5cfe2}
+.pad .fn{background:#ffeede;font-size:26px}
+.display{min-width:min(340px,100%);min-height:76px;border-radius:18px;background:#fff;border:4px dashed var(--accent);display:flex;align-items:center;justify-content:center;font-size:var(--big);font-weight:900;padding:0 16px}
+.display.empty{color:#b6bdd0}
+.field{min-width:130px;min-height:70px;border-radius:16px;background:#fff;border:4px dashed #b8c4dd;display:inline-flex;align-items:center;justify-content:center;font-size:clamp(24px,3vw,36px);font-weight:900;padding:0 10px}
+.field.act{border-color:var(--accent);border-style:solid;box-shadow:0 0 0 4px rgba(255,207,63,.6)}
+.seq{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.seq .known{background:#eef4ff;border-radius:16px;min-height:70px;display:inline-flex;align-items:center;padding:0 14px;font-weight:900;font-size:clamp(24px,3vw,36px)}
+.seq .arr{font-size:24px;opacity:.6}
+table.pv{border-collapse:separate;border-spacing:6px;margin:0 auto}
+table.pv th{background:var(--accent);color:#fff;border-radius:12px;padding:8px 6px;font-size:clamp(18px,2.2vw,26px);min-width:clamp(62px,8vw,90px)}
+table.pv td .field{min-width:clamp(62px,8vw,90px)}
+.cmp{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.slot{width:90px;height:90px;border-radius:50%;border:5px dashed var(--accent);display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;background:#fff}
+.cmpbtns{display:flex;gap:16px;justify-content:center}
+.cmpbtns .opt{width:110px;font-size:52px}
+.store,.sled{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;min-height:96px;padding:12px;border-radius:20px}
+.store{background:#f3f6ff}
+.sled{background:repeating-linear-gradient(90deg,#c98a4a 0 30px,#b77838 30px 60px);border:4px solid #7a4a1d}
+.box{min-width:120px;min-height:74px;border-radius:14px;background:linear-gradient(160deg,#e74c3c,#a93226);color:#fff;font-weight:900;font-size:clamp(22px,2.8vw,32px);box-shadow:0 5px 0 rgba(0,0,0,.25);padding:6px 12px;position:relative}
+.box:nth-child(3n+2){background:linear-gradient(160deg,#2e8b57,#1d5a38)}.box:nth-child(3n){background:linear-gradient(160deg,#2f7fd1,#1d4f86)}
+.box small{display:block;font-size:14px;opacity:.85}
+.nlwrap{width:100%;max-width:900px;margin:0 auto}
+.nl{width:100%;height:auto;touch-action:none;display:block}
+.actions{display:flex;gap:14px;padding:10px 14px 14px;justify-content:flex-end;align-items:center}
+.actions .btn{min-width:180px;font-size:clamp(20px,2.4vw,26px)}
+/* Modal */
+.modalbg{position:fixed;inset:0;background:rgba(10,15,35,.6);z-index:50;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal{background:#fff;border-radius:28px;padding:24px;max-width:640px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.modal h2{margin:0 0 10px}
+.modal .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;justify-content:flex-end}
+.modal input{font:inherit;font-size:26px;padding:12px 16px;border-radius:14px;border:3px solid #ccd;width:100%;-webkit-user-select:text;user-select:text}
+/* Ergebnis */
+.result{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;color:#fff;text-align:center}
+.rstars{font-size:clamp(56px,9vw,96px);letter-spacing:6px}
+.rstars .off{opacity:.25}
+.present{font-size:110px;animation:wobble 1.2s infinite;background:none}
+@keyframes wobble{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.reveal{font-size:110px;animation:pop .6s ease}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.3)}}
+.panel{background:rgba(255,255,255,.95);color:var(--ink);border-radius:var(--r);padding:16px 20px;max-width:720px;width:100%}
+/* Dorf / Album */
+.village{width:100%;max-width:1100px;margin:0 auto;border-radius:var(--r);overflow:hidden;box-shadow:0 8px 0 rgba(0,0,0,.25);display:block}
+.decolist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;padding:14px 18px 28px}
+.deco{background:rgba(255,255,255,.92);border-radius:16px;padding:10px 14px;display:flex;gap:10px;align-items:center}
+.deco.off{opacity:.55}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;padding:16px 18px}
+.stk{aspect-ratio:1;border-radius:20px;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;font-size:58px}
+.stk.off{background:rgba(255,255,255,.25);color:#fff;font-size:40px}
+.twinkle{animation:tw 1.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.3}}
+/* Eltern */
+.parents{background:#f4f6fb;color:var(--ink)}
+.parents .bar{background:#1d2340}
+.pwrap{padding:16px 18px 40px;display:flex;flex-direction:column;gap:16px;max-width:1100px;margin:0 auto;width:100%}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tile{background:#fff;border-radius:16px;padding:14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.tile b{display:block;font-size:30px}
+.tile span{font-size:15px;color:#556}
+.sec{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.sec h3{margin:0 0 10px}
+.brow{display:grid;grid-template-columns:minmax(140px,240px) 1fr 120px;gap:10px;align-items:center;margin:6px 0;font-size:17px}
+.bt{height:16px;background:#e6e9f2;border-radius:8px;overflow:hidden}.bt i{display:block;height:100%;border-radius:8px}
+table.list{width:100%;border-collapse:collapse;font-size:16px}
+table.list td,table.list th{padding:7px 6px;border-bottom:1px solid #eceff5;text-align:left}
+.note{font-size:16px;color:#556;line-height:1.4}
+.fx{position:fixed;z-index:60;pointer-events:none;font-size:34px;animation:burst 1.1s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) rotate(260deg);opacity:0}}
+.fade{animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}}
+.trainsel{display:flex;flex-wrap:wrap;gap:12px;padding:6px 18px}
+.trainsel .btn.on{outline:5px solid var(--gold)}
+h2.white{color:#fff;margin:8px 18px}
+</style>
+</head>
+<body>
+<div id="snow" aria-hidden="true"></div>
+<div id="app"></div>
+<noscript><p style="color:#fff;padding:20px;font-size:22px">Dieses Spiel braucht JavaScript. Bitte über einen Link in Safari öffnen (nicht in der Datei-Vorschau).</p></noscript>
+<script>
+/* ===== WICHTELWERKSTATT – Aufgabenlogik (ohne Grafik, separat testbar) ===== */
+var WL = (function () {
+  'use strict';
+  var rnd = Math.random;
+  function setRng(f) { rnd = f; }
+  function ri(a, b) { return a + Math.floor(rnd() * (b - a + 1)); }
+  function pick(arr) { return arr[Math.floor(rnd() * arr.length)]; }
+  function shuffle(arr) { var a = arr.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  var WORLDS = [
+    { id: 0, name: 'Wichtelwerkstatt', max: 1000, digits: 3, steps: [1, 10, 100], seqSteps: [2, 5, 10, 20, 25, 50, 100], nlSteps: [10, 100], roundPlaces: [10, 100] },
+    { id: 1, name: 'Schneeland', max: 10000, digits: 4, steps: [1, 10, 100, 1000], seqSteps: [10, 50, 100, 200, 250, 500, 1000], nlSteps: [10, 100, 1000], roundPlaces: [10, 100, 1000] },
+    { id: 2, name: 'Rentierland', max: 100000, digits: 5, steps: [10, 100, 1000, 10000], seqSteps: [100, 500, 1000, 2000, 2500, 5000, 10000], nlSteps: [100, 1000, 10000], roundPlaces: [100, 1000, 10000] },
+    { id: 3, name: 'Weihnachtsstern', max: 1000000, digits: 6, steps: [100, 1000, 10000, 100000], seqSteps: [1000, 5000, 10000, 20000, 25000, 50000, 100000], nlSteps: [1000, 10000, 100000], roundPlaces: [1000, 10000, 100000] }
+  ];
+
+  var PLACES = [
+    { v: 1, s: 'E', n: 'Einer' }, { v: 10, s: 'Z', n: 'Zehner' }, { v: 100, s: 'H', n: 'Hunderter' },
+    { v: 1000, s: 'T', n: 'Tausender' }, { v: 10000, s: 'ZT', n: 'Zehntausender' }, { v: 100000, s: 'HT', n: 'Hunderttausender' }, { v: 1000000, s: 'M', n: 'Million' }
+  ];
+  function place(v) { for (var i = 0; i < PLACES.length; i++) if (PLACES[i].v === v) return PLACES[i]; return null; }
+  function stelle(v) { return place(v).n + 'stelle'; }
+  function digitAt(n, v) { return Math.floor(n / v) % 10; }
+  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function numLen(n) { return String(n).length; }
+
+  /* ---------- Zahlwörter ---------- */
+  var ONES = ['', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn'];
+  var TENS = ['', '', 'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'sechzig', 'siebzig', 'achtzig', 'neunzig'];
+  var SH = '­';
+  function below100(x, final) {
+    if (x === 0) return '';
+    if (x === 1) return final ? 'eins' : 'ein';
+    if (x < 20) return ONES[x];
+    var t = Math.floor(x / 10), o = x % 10;
+    if (o === 0) return TENS[t];
+    return (o === 1 ? 'ein' : ONES[o]) + 'und' + TENS[t];
+  }
+  function below1000(x, final) {
+    var h = Math.floor(x / 100), r = x % 100, parts = [];
+    if (h > 0) parts.push((h === 1 ? 'ein' : ONES[h]) + 'hundert');
+    if (r > 0) parts.push(below100(r, final));
+    return parts.join(SH);
+  }
+  function words(n) {
+    if (n === 0) return 'null';
+    if (n === 1000000) return 'eine Million';
+    var t = Math.floor(n / 1000), r = n % 1000, parts = [];
+    if (t > 0) parts.push((t === 1 ? 'ein' : below1000(t, false)) + SH + 'tausend');
+    if (r > 0) parts.push(below1000(r, true));
+    return parts.join(SH);
+  }
+  function plainWords(n) { return words(n).split(SH).join(''); }
+
+  /* ---------- Zahlen erzeugen ---------- */
+  function genNumber(w, opts) {
+    opts = opts || {};
+    var d = WORLDS[w].digits, lo = Math.pow(10, d - 1), hi = Math.pow(10, d) - 1;
+    var n = ri(lo, hi);
+    if (opts.zero || rnd() < 0.3) { // eine innere Null
+      var p = Math.pow(10, ri(0, d - 2));
+      n = n - digitAt(n, p) * p;
+    }
+    return n;
+  }
+  function hasInnerZero(n) { var s = String(n); return s.slice(1).indexOf('0') >= 0; }
+  function partsOf(n) { var res = []; for (var i = PLACES.length - 1; i >= 0; i--) { var v = PLACES[i].v; if (v <= n || (n === 0 && v === 1)) res.push({ v: v, d: digitAt(n, v), s: PLACES[i].s, n: PLACES[i].n }); } return res; }
+  function placesFor(n) { return partsOf(n); }
+  function partsText(n, withZero) { return partsOf(n).filter(function (p) { return withZero || p.d > 0; }).map(function (p) { return p.d + ' ' + p.s; }).join(', '); }
+  function inRange(w, x) { return x >= 0 && x <= WORLDS[w].max && Math.floor(x) === x; }
+
+  function uniqueFill(correct, cands, w, count, fallbackStep) {
+    var out = [correct], seen = {}; seen[correct] = 1;
+    cands.forEach(function (c) { if (out.length < count && inRange(w, c) && c > 0 && !seen[c]) { seen[c] = 1; out.push(c); } });
+    var k = 1;
+    while (out.length < count && k < 50) {
+      [correct + k * fallbackStep, correct - k * fallbackStep].forEach(function (c) { if (out.length < count && inRange(w, c) && c > 0 && !seen[c]) { seen[c] = 1; out.push(c); } });
+      k++;
+    }
+    return shuffle(out);
+  }
+
+  /* ---------- Bereiche & Typen ---------- */
+  var AREAS = {
+    A: 'Zahlen lesen & schreiben', B: 'Zahlenstrahl', C: 'Vorgänger, Nachfolger & Folgen',
+    D: 'Stellenwerte & Zerlegen', E: 'Sortieren & Vergleichen', F: 'Runden'
+  };
+  var TYPE_INFO = {
+    readNumber: { area: 'A', name: 'Zahlwort erkennen' }, writeNumber: { area: 'A', name: 'Zahl schreiben' },
+    fixLabel: { area: 'A', name: 'Falsche Schilder korrigieren' },
+    nlPlace: { area: 'B', name: 'Zahl am Zahlenstrahl einordnen' }, nlRead: { area: 'B', name: 'Zahl am Zahlenstrahl ablesen' },
+    nlBetween: { area: 'B', name: 'Zahl zwischen zwei Zahlen' }, nlDistance: { area: 'B', name: 'Abstände am Zahlenstrahl' },
+    stepNeighbor: { area: 'C', name: 'Vorgänger/Nachfolger mit Schrittweite' }, sequence: { area: 'C', name: 'Zahlenfolgen ergänzen' },
+    decompose: { area: 'D', name: 'Zahl in Stellenwerttafel zerlegen' }, compose: { area: 'D', name: 'Zahl aus Stellenwerten zusammensetzen' },
+    digitValue: { area: 'D', name: 'Wert einer Ziffer' },
+    compare: { area: 'E', name: 'Vergleichszeichen einsetzen' }, sort: { area: 'E', name: 'Zahlen sortieren' },
+    pickExtreme: { area: 'E', name: 'Größte/kleinste Zahl finden' },
+    round: { area: 'F', name: 'Runden' }
+  };
+  var AREA_TYPES = {};
+  Object.keys(TYPE_INFO).forEach(function (t) { var a = TYPE_INFO[t].area; (AREA_TYPES[a] = AREA_TYPES[a] || []).push(t); });
+
+  /* ---------- Generatoren ---------- */
+  var G = {};
+
+  function nearMisses(n, w) {
+    var s = String(n), c = [];
+    if (s.indexOf('0') > 0) c.push(parseInt(s.replace('0', ''), 10)); // Null vergessen
+    for (var i = 1; i < s.length; i++) { // Nachbarziffern tauschen
+      if (s[i] !== s[i - 1]) { var a = s.split(''); var t = a[i]; a[i] = a[i - 1]; a[i - 1] = t; if (a[0] !== '0') c.push(parseInt(a.join(''), 10)); }
+    }
+    if (numLen(n * 10) <= WORLDS[w].digits) c.push(n * 10);
+    var p = Math.pow(10, ri(0, s.length - 1)); c.push(n + p); c.push(n - p);
+    return shuffle(c);
+  }
+
+  G.readNumber = function (w) {
+    var n = genNumber(w);
+    return { type: 'readNumber', w: w, kind: 'choice', n: n, answer: n, options: uniqueFill(n, nearMisses(n, w), w, 4, Math.pow(10, ri(0, WORLDS[w].digits - 2))) };
+  };
+  G.writeNumber = function (w) { var n = genNumber(w); return { type: 'writeNumber', w: w, kind: 'input', n: n, answer: n }; };
+  G.fixLabel = function (w) {
+    var n, wrong, guard = 0;
+    do {
+      n = genNumber(w, { zero: true });
+      var cands = nearMisses(n, w).filter(function (c) { return c !== n && c > 0 && inRange(w, c); });
+      wrong = cands[0];
+      guard++;
+    } while ((wrong === undefined || !hasInnerZero(n)) && guard < 50);
+    return { type: 'fixLabel', w: w, kind: 'input', n: n, wrong: wrong, answer: n };
+  };
+  G.digitValue = function (w) {
+    var n, places, p;
+    n = genNumber(w);
+    places = partsOf(n).filter(function (x) { return x.d > 0; });
+    p = pick(places);
+    var vals = partsOf(n).map(function (x) { return p.d * x.v; });
+    var opts = shuffle([p.d * p.v].concat(shuffle(vals.filter(function (v) { return v !== p.d * p.v; })).slice(0, 3)));
+    return { type: 'digitValue', w: w, kind: 'choice', n: n, pv: p.v, digit: p.d, answer: p.d * p.v, options: opts };
+  };
+
+  function nlSetup(w) {
+    var s = pick(WORLDS[w].nlSteps), span = 10 * s, maxStart = WORLDS[w].max / span - 1;
+    var a = span * ri(0, maxStart);
+    return { s: s, a: a, b: a + span };
+  }
+  G.nlPlace = function (w) { var L = nlSetup(w), ti = ri(1, 9); return { type: 'nlPlace', w: w, kind: 'nl', a: L.a, s: L.s, ti: ti, target: L.a + ti * L.s, answer: ti }; };
+  G.nlRead = function (w) { var L = nlSetup(w), ti = ri(1, 9); return { type: 'nlRead', w: w, kind: 'input', a: L.a, s: L.s, ti: ti, answer: L.a + ti * L.s }; };
+  G.nlDistance = function (w) {
+    var L = nlSetup(w), i = ri(0, 7), j = ri(i + 2, 10);
+    return { type: 'nlDistance', w: w, kind: 'input', a: L.a, s: L.s, i: i, j: j, answer: (j - i) * L.s };
+  };
+  G.nlBetween = function (w) {
+    var L = nlSetup(w), i = ri(0, 7), k = ri(2, Math.min(4, 10 - i));
+    var X = L.a + i * L.s, Y = X + k * L.s;
+    var unit = L.s >= 10 ? L.s / 10 : 1;
+    var inner = [];
+    for (var v = X + unit; v < Y; v += unit) inner.push(v);
+    var correct = pick(inner);
+    var outs = [], seen = {};
+    var cand = [X - unit * ri(1, 9), Y + unit * ri(1, 9), Y + L.s * ri(1, 3), X - L.s * ri(1, 3), Y + unit, X - unit, Y + 2 * L.s + unit, Y + 3 * L.s];
+    cand.forEach(function (c) { if (outs.length < 3 && inRange(w, c) && (c < X || c > Y) && !seen[c]) { seen[c] = 1; outs.push(c); } });
+    var m = 4; while (outs.length < 3) { var c2 = Y + m * L.s; if (inRange(w, c2) && !seen[c2]) { seen[c2] = 1; outs.push(c2); } else { c2 = X - m * L.s; if (inRange(w, c2) && !seen[c2]) { seen[c2] = 1; outs.push(c2); } } m++; if (m > 40) break; }
+    return { type: 'nlBetween', w: w, kind: 'choice', X: X, Y: Y, a: L.a, s: L.s, answer: correct, options: shuffle([correct].concat(outs)) };
+  };
+
+  G.stepNeighbor = function (w) {
+    var W = WORLDS[w], step, dir, n, res, guard = 0;
+    do {
+      step = pick(W.steps); dir = rnd() < 0.5 ? -1 : 1;
+      n = genNumber(w);
+      if (rnd() < 0.35 && step >= 10) n = Math.floor(n / step) * step; // "runde" Zahlen wie 337.000
+      if (rnd() < 0.3) { // Übergang erzwingen
+        var d = digitAt(n, step), want = dir > 0 ? 9 : 0;
+        n = n + (want - d) * step;
+      }
+      res = n + dir * step; guard++;
+    } while ((!inRange(w, n) || !inRange(w, res) || n === 0 || n >= W.max) && guard < 100);
+    return { type: 'stepNeighbor', w: w, kind: 'input', n: n, step: step, dir: dir, answer: res };
+  };
+
+  G.sequence = function (w) {
+    var W = WORLDS[w], d, dir, start, seq, guard = 0, len = 6;
+    do {
+      d = pick(W.seqSteps); dir = rnd() < 0.5 ? -1 : 1;
+      var total = d * (len - 1);
+      if (total >= W.max) { guard++; continue; }
+      var lo = dir > 0 ? 0 : total, hi = dir > 0 ? W.max - total : W.max;
+      start = Math.floor(ri(lo, hi) / d) * d;
+      if (rnd() < 0.4 && d >= 10) start += ri(1, 9) * (d >= 100 ? d / 10 : 1); // nicht immer glatte Startzahl
+      seq = []; for (var i = 0; i < len; i++) seq.push(start + dir * i * d);
+      guard++;
+    } while ((!seq || !seq.every(function (x) { return inRange(w, x); }) || seq[0] === 0) && guard < 200);
+    var hidden = shuffle([2, 3, 4, 5]).slice(0, rnd() < 0.5 ? 1 : 2).sort();
+    return { type: 'sequence', w: w, kind: 'multi', seq: seq, d: d, dir: dir, hidden: hidden, answer: hidden.map(function (i) { return seq[i]; }) };
+  };
+
+  G.decompose = function (w) {
+    var n = genNumber(w);
+    var cols = partsOf(n);
+    return { type: 'decompose', w: w, kind: 'table', n: n, cols: cols.map(function (c) { return c.v; }), answer: cols.map(function (c) { return c.d; }) };
+  };
+  G.compose = function (w) {
+    var n = genNumber(w, { zero: rnd() < 0.6 });
+    var parts = partsOf(n).filter(function (p) { return p.d > 0; });
+    var style = rnd() < 0.5 ? 'short' : 'expanded';
+    var shuffled = rnd() < 0.5;
+    var list = parts.map(function (p) { return { v: p.v, d: p.d }; });
+    if (shuffled) list = shuffle(list);
+    return { type: 'compose', w: w, kind: 'input', n: n, style: style, list: list, answer: n };
+  };
+
+  function cmpSign(a, b) { return a < b ? '<' : a > b ? '>' : '='; }
+  function similarTo(n, w) {
+    var len = numLen(n), guard = 0, m;
+    do {
+      var v = Math.pow(10, ri(0, len - 1)), d = digitAt(n, v), nd = ri(0, 9);
+      if (v === Math.pow(10, len - 1) && nd === 0) nd = 1;
+      m = n + (nd - d) * v; guard++;
+    } while ((m === n || !inRange(w, m) || m <= 0) && guard < 100);
+    return m;
+  }
+  G.compare = function (w) {
+    var a = genNumber(w), b, eqForm = false;
+    var r = rnd();
+    if (r < 0.15) { b = a; eqForm = true; }
+    else if (r < 0.3) { var s = String(a); var t = s[0] + s.slice(1).split('').reverse().join(''); b = parseInt(t, 10); if (b === a) b = similarTo(a, w); }
+    else b = similarTo(a, w);
+    var swap = rnd() < 0.5;
+    if (eqForm && swap) swap = false;
+    var L = swap ? b : a, R = swap ? a : b;
+    return { type: 'compare', w: w, kind: 'compare', L: L, R: R, rForm: eqForm ? 'parts' : 'num', answer: cmpSign(L, R) };
+  };
+  function similarSet(w, k) {
+    var base = genNumber(w), set = [base], seen = {}, guard = 0; seen[base] = 1;
+    while (set.length < k && guard < 500) {
+      var m = similarTo(pick(set), w);
+      if (!seen[m] && numLen(m) >= WORLDS[w].digits - 1) { seen[m] = 1; set.push(m); }
+      guard++;
+    }
+    return shuffle(set);
+  }
+  G.sort = function (w) {
+    var k = w < 2 ? 4 : 5, items = similarSet(w, k), dir = rnd() < 0.5 ? 'asc' : 'desc';
+    var ans = items.slice().sort(function (x, y) { return dir === 'asc' ? x - y : y - x; });
+    return { type: 'sort', w: w, kind: 'sort', items: items, dir: dir, answer: ans };
+  };
+  G.pickExtreme = function (w) {
+    var items = similarSet(w, 4), mode = rnd() < 0.5 ? 'max' : 'min';
+    var ans = mode === 'max' ? Math.max.apply(null, items) : Math.min.apply(null, items);
+    return { type: 'pickExtreme', w: w, kind: 'choice', mode: mode, options: items, answer: ans };
+  };
+
+  function roundTo(n, P) { return Math.floor((n + P / 2) / P) * P; }
+  G.round = function (w) {
+    var W = WORLDS[w], P = pick(W.roundPlaces), n, guard = 0;
+    do {
+      n = ri(P, W.max - 1);
+      if (rnd() < 0.35 && P >= 10) { var q = P / 10; n = n - digitAt(n, q) * q + (rnd() < 0.5 ? 4 : 5) * q; }
+      guard++;
+    } while ((n % P === 0 || !inRange(w, n) || n < P) && guard < 100);
+    var r = roundTo(n, P), F = Math.floor(n / P) * P, C = F + P;
+    var cands = [F, C];
+    if (P * 10 <= W.max) cands.push(roundTo(n, P * 10));
+    if (P >= 10) cands.push(roundTo(n, P / 10));
+    cands.push(r + P, r - P, r + 2 * P);
+    cands = cands.filter(function (c) { return c !== n; });
+    var kind = rnd() < 0.5 ? 'choice' : 'input';
+    var opts = uniqueFill(r, cands, w, 4, P).filter(function (c) { return c !== n; });
+    return { type: 'round', w: w, kind: kind, n: n, P: P, answer: r, options: opts };
+  };
+
+  function generate(type, w) { return G[type](w); }
+
+  /* ---------- Prüfen ---------- */
+  function check(t, g) {
+    if (g === null || g === undefined) return false;
+    if (t.kind === 'multi' || t.kind === 'table' || t.kind === 'sort') {
+      if (!Array.isArray(g) || g.length !== t.answer.length) return false;
+      for (var i = 0; i < g.length; i++) if (Number(g[i]) !== t.answer[i]) return false;
+      return true;
+    }
+    if (t.kind === 'compare') return g === t.answer;
+    return Number(g) === t.answer;
+  }
+
+  /* ---------- Texte ---------- */
+  function prompt(t) {
+    var W = WORLDS[t.w];
+    switch (t.type) {
+      case 'readNumber': return 'Auf dem Geschenk steht ein Zahlwort. Welche Zahl ist gemeint?';
+      case 'writeNumber': return 'Schreibe die Zahl mit Ziffern auf das Etikett.';
+      case 'fixLabel': return 'Ups! Dieses Etikett ist falsch. Im Paket steckt: ' + partsText(t.n, true) + '. Schreibe das richtige Etikett!';
+      case 'digitValue': return 'Welchen Wert hat die leuchtende Ziffer ' + t.digit + '?';
+      case 'nlPlace': return 'Schiebe den Schlitten genau auf ' + fmt(t.target) + '.';
+      case 'nlRead': return 'Welche Zahl zeigt der Pfeil?';
+      case 'nlDistance': return 'Wie weit ist es von der Glocke bis zum Stern?';
+      case 'nlBetween': return 'Welche Zahl liegt zwischen ' + fmt(t.X) + ' und ' + fmt(t.Y) + '?';
+      case 'stepNeighbor':
+        if (t.step === 1) return t.dir < 0 ? 'Welche Zahl ist der Vorgänger von ' + fmt(t.n) + '?' : 'Welche Zahl ist der Nachfolger von ' + fmt(t.n) + '?';
+        return t.dir < 0 ? 'Das Rentier springt ' + fmt(t.step) + ' zurück. Wo landet es?' : 'Das Rentier springt ' + fmt(t.step) + ' nach vorne. Wo landet es?';
+      case 'sequence': return 'Ergänze die fehlenden Zahlen der Zahlenfolge.';
+      case 'decompose': return 'Trage ' + fmt(t.n) + ' in die Stellenwerttafel ein.';
+      case 'compose': return 'Setze die Zahl zusammen.';
+      case 'compare': return 'Welches Zeichen gehört in die Mitte?';
+      case 'sort': return t.dir === 'asc' ? 'Lade die Geschenke der Größe nach in den Schlitten – von der kleinsten zur größten Zahl.' : 'Lade die Geschenke der Größe nach in den Schlitten – von der größten zur kleinsten Zahl.';
+      case 'pickExtreme': return t.mode === 'max' ? 'Welches Geschenk hat die größte Zahl?' : 'Welches Geschenk hat die kleinste Zahl?';
+      case 'round': return 'Runde ' + fmt(t.n) + ' auf ' + place(t.P).n + '.';
+    }
+    return '';
+  }
+  function stepExpr(t) { return fmt(t.n) + (t.dir < 0 ? ' − ' : ' + ') + fmt(t.step) + ' = ?'; }
+  function composeText(t) {
+    if (t.style === 'short') return t.list.map(function (p) { return p.d + ' ' + place(p.v).s; }).join(' + ');
+    return t.list.map(function (p) { return fmt(p.d * p.v); }).join(' + ');
+  }
+
+  function readHelp(n) {
+    if (n < 1000) return 'Lies das Zahlwort in Teilen: ' + partsOf(n).map(function (p) { return p.d + ' ' + p.n; }).join(', ') + '. Achtung: Bei „…und…zig“ kommt der Einer zuerst, z. B. „neunundachtzig“ = 89.';
+    var t = Math.floor(n / 1000), r = n % 1000;
+    return 'Alles vor „tausend“ sagt dir die Tausender: „' + plainWords(t) + '“ = ' + t + '. Danach kommen die letzten drei Stellen: ' + (r === 0 ? 'hier nichts, also 000' : '„' + plainWords(r) + '“ = ' + ('00' + r).slice(-3)) + '. Hinter dem Tausenderpunkt stehen immer genau drei Ziffern – fehlende Stellen füllst du mit 0.';
+  }
+  function compareReason(a, b) {
+    if (a === b) return 'Beide Zahlen sind gleich groß.';
+    var la = numLen(a), lb = numLen(b);
+    if (la !== lb) return fmt(a) + ' hat ' + la + ' Stellen, ' + fmt(b) + ' hat ' + lb + ' Stellen. Die Zahl mit mehr Stellen ist größer.';
+    for (var v = Math.pow(10, la - 1); v >= 1; v /= 10) {
+      var da = digitAt(a, v), db = digitAt(b, v);
+      if (da !== db) return 'Vergleiche von links nach rechts. Bis zur ' + stelle(v) + ' sind die Ziffern gleich. An der ' + stelle(v) + ' hat ' + fmt(a) + ' eine ' + da + ' und ' + fmt(b) + ' eine ' + db + '. ' + da + (da > db ? ' > ' : ' < ') + db + ', also ist ' + fmt(a) + (da > db ? ' größer.' : ' kleiner.');
+    }
+    return '';
+  }
+
+  // Erklärung bei falscher Antwort (ohne die Lösung direkt zu verraten, außer reveal=true)
+  function explain(t, g, reveal) {
+    var s = '';
+    switch (t.type) {
+      case 'readNumber': case 'writeNumber':
+        s = readHelp(t.n);
+        if (g !== null && g !== undefined && String(g).length !== String(t.n).length) s = 'Deine Zahl hat ' + String(g).length + ' Stellen, die gesuchte Zahl hat ' + String(t.n).length + '. ' + s;
+        break;
+      case 'fixLabel': case 'compose':
+        var zeros = partsOf(t.n).filter(function (p) { return p.d === 0; });
+        s = 'Schreibe von links nach rechts: Die größte Stelle kommt nach links.';
+        if (t.type === 'compose' && t.list.length > 1) s = 'Sortiere zuerst: Die größte Stelle kommt ganz nach links, die Einer ganz nach rechts.';
+        if (zeros.length) s += ' Achtung: Es gibt keine ' + zeros.map(function (p) { return p.n; }).join(' und keine ') + '. An diese Stelle musst du eine 0 schreiben, sonst rutschen die anderen Ziffern an den falschen Platz.';
+        if (g !== null && g !== undefined && String(g).length !== String(t.n).length) s = 'Deine Zahl hat ' + String(g).length + ' Stellen, die richtige Zahl braucht ' + String(t.n).length + ' Stellen. ' + s;
+        break;
+      case 'digitValue':
+        var pos = numLen(t.n) - Math.round(Math.log10(t.pv));
+        s = 'Zähle von rechts: Einer, Zehner, Hunderter, Tausender … Die leuchtende Ziffer steht an der ' + stelle(t.pv) + '. ' + t.digit + ' ' + place(t.pv).n + ' sind also ' + t.digit + ' · ' + fmt(t.pv) + '.';
+        break;
+      case 'nlPlace':
+        s = 'Jeder Strich ist ein Schritt von ' + fmt(t.s) + '. Zähle von ' + fmt(t.a) + ' aus weiter: ' + fmt(t.a) + ', ' + fmt(t.a + t.s) + ', ' + fmt(t.a + 2 * t.s) + ' …';
+        if (typeof g === 'number') s = 'Dein Schlitten steht bei ' + fmt(t.a + g * t.s) + (g < t.ti ? ' – das ist zu klein. ' : ' – das ist zu groß. ') + s;
+        break;
+      case 'nlRead':
+        s = 'Der Zahlenstrahl geht von ' + fmt(t.a) + ' bis ' + fmt(t.a + 10 * t.s) + '. Das sind 10 Abschnitte, also ist jeder Strich ' + fmt(t.s) + '. Zähle die Striche bis zum Pfeil.';
+        break;
+      case 'nlDistance':
+        s = 'Zähle die Sprünge zwischen Glocke und Stern. Jeder Sprung ist ' + fmt(t.s) + '. Du kannst auch rechnen: Stern-Zahl minus Glocken-Zahl.';
+        break;
+      case 'nlBetween':
+        s = '„Zwischen“ heißt: größer als ' + fmt(t.X) + ' und kleiner als ' + fmt(t.Y) + '.';
+        if (typeof g === 'number') s = fmt(g) + ' ist ' + (g < t.X ? 'kleiner als ' + fmt(t.X) : 'größer als ' + fmt(t.Y)) + '. ' + s;
+        break;
+      case 'stepNeighbor':
+        var nm = stelle(t.step), d = digitAt(t.n, t.step);
+        s = 'Bei ' + (t.dir < 0 ? '− ' : '+ ') + fmt(t.step) + ' verändert sich die ' + nm + '. Dort steht eine ' + d + '.';
+        if (t.dir > 0 && d === 9) s += ' Aus 9 + 1 werden 10 ' + place(t.step).n + ' = 1 ' + place(t.step * 10).n + '. Die ' + nm + ' wird 0 und die Stelle links daneben wird um 1 größer (steht dort auch eine 9, geht es genauso weiter).';
+        else if (t.dir < 0 && d === 0) s += ' Von 0 kannst du nichts wegnehmen. Du tauschst 1 ' + place(t.step * 10).n + ' in 10 ' + place(t.step).n + ' um. Dann steht an der ' + nm + ' eine 9 und die Stelle links daneben wird um 1 kleiner.';
+        else s += ' Sie wird ' + (t.dir < 0 ? 'um 1 kleiner: ' + (d - 1) : 'um 1 größer: ' + (d + 1)) + '. Alle anderen Ziffern bleiben gleich.';
+        if (typeof g === 'number') {
+          if (g === t.n - t.dir * t.step) s = 'Du hast in die falsche Richtung gerechnet. ' + s;
+          else if (t.step * 10 <= WORLDS[t.w].max && g === t.n + t.dir * t.step * 10) s = 'Du hast die ' + stelle(t.step * 10) + ' verändert – das wäre ' + fmt(t.step * 10) + '. ' + s;
+          else if (t.step >= 10 && g === t.n + t.dir * t.step / 10) s = 'Du hast die ' + stelle(t.step / 10) + ' verändert – das wäre nur ' + fmt(t.step / 10) + '. ' + s;
+        }
+        break;
+      case 'sequence':
+        var a0 = t.seq[0], a1 = t.seq[1];
+        s = 'Schau auf den Anfang: Von ' + fmt(a0) + ' zu ' + fmt(a1) + ' sind es ' + (t.dir > 0 ? '+ ' : '− ') + fmt(t.d) + '. So geht es bei jedem Schritt weiter.';
+        break;
+      case 'decompose':
+        var wrongCols = [];
+        if (Array.isArray(g)) t.cols.forEach(function (v, i) { if (Number(g[i]) !== t.answer[i]) wrongCols.push(place(v).n); });
+        s = (wrongCols.length ? 'Schau dir noch einmal diese Spalten an: ' + wrongCols.join(', ') + '. ' : '') + 'Die Einer stehen ganz rechts. Jede Stelle weiter links ist zehnmal so viel wert.';
+        break;
+      case 'compare':
+        if (t.rForm === 'parts') s = 'Setze rechts zuerst die Zahl zusammen: ' + partsText(t.R, false) + ' = ' + fmt(t.R) + '. ';
+        s += compareReason(t.L, t.R) + ' Merke: Die Spitze des Zeichens zeigt immer zur kleineren Zahl.';
+        break;
+      case 'sort': case 'pickExtreme':
+        var order = t.type === 'sort' ? t.answer : null;
+        if (t.type === 'sort' && Array.isArray(g)) {
+          for (var i = 0; i < g.length; i++) if (g[i] !== t.answer[i]) { s = 'Platz ' + (i + 1) + ' stimmt noch nicht. ' + compareReason(g[i], t.answer[i]); break; }
+        } else if (t.type === 'pickExtreme' && typeof g === 'number') s = compareReason(g, t.answer);
+        s += ' Tipp: Vergleiche immer Stelle für Stelle von links.';
+        break;
+      case 'round':
+        var q = t.P / 10, dd = digitAt(t.n, q), F = Math.floor(t.n / t.P) * t.P;
+        s = 'Beim Runden auf ' + place(t.P).n + ' schaust du auf die Stelle rechts daneben, die ' + stelle(q) + '. Dort steht eine ' + dd + '. ' + (dd <= 4 ? 'Bei 0, 1, 2, 3, 4 wird abgerundet.' : 'Bei 5, 6, 7, 8, 9 wird aufgerundet.') + ' ' + fmt(t.n) + ' liegt zwischen ' + fmt(F) + ' und ' + fmt(F + t.P) + '.';
+        if (typeof g === 'number') {
+          if (t.P * 10 <= WORLDS[t.w].max && g === roundTo(t.n, t.P * 10) && g !== t.answer) s = 'Du hast auf ' + place(t.P * 10).n + ' gerundet. ' + s;
+          else if (t.P >= 10 && g === roundTo(t.n, t.P / 10) && g !== t.answer) s = 'Du hast auf ' + place(t.P / 10).n + ' gerundet. ' + s;
+        }
+        break;
+    }
+    if (reveal) s += ' Die richtige Lösung ist: ' + solutionText(t) + '.';
+    return s;
+  }
+  function solutionText(t) {
+    if (t.kind === 'multi') return t.answer.map(fmt).join(' und ');
+    if (t.kind === 'table') return t.cols.map(function (v, i) { return t.answer[i] + ' ' + place(v).s; }).join(', ');
+    if (t.kind === 'sort') return t.answer.map(fmt).join(t.dir === 'asc' ? ' < ' : ' > ');
+    if (t.kind === 'compare') return fmt(t.L) + ' ' + t.answer + ' ' + (t.rForm === 'parts' ? partsText(t.R, false) : fmt(t.R));
+    if (t.kind === 'nl') return fmt(t.target);
+    if (t.type === 'stepNeighbor') return fmt(t.n) + (t.dir < 0 ? ' − ' : ' + ') + fmt(t.step) + ' = ' + fmt(t.answer);
+    if (t.type === 'round') return fmt(t.n) + ' ≈ ' + fmt(t.answer);
+    return fmt(t.answer);
+  }
+  function hint(t) {
+    switch (TYPE_INFO[t.type].area) {
+      case 'A': return 'Zerlege die Zahl in Tausender und den Rest. Hinter dem Tausenderpunkt stehen immer drei Ziffern.';
+      case 'B': return 'Schau zuerst, wie groß ein Schritt von Strich zu Strich ist: (Ende − Anfang) : 10.';
+      case 'C': return t.type === 'sequence' ? 'Finde heraus, um wie viel sich die Zahlen von einer zur nächsten verändern.' : 'Überlege, welche Stelle sich verändert: Bei ' + fmt(t.step) + ' ist es die ' + stelle(t.step) + '.';
+      case 'D': return 'Stellenwerte von rechts: E, Z, H, T, ZT, HT. Fehlt eine Stelle, schreibst du eine 0.';
+      case 'E': return 'Vergleiche von links nach rechts – die erste unterschiedliche Ziffer entscheidet.';
+      case 'F': return 'Schau auf die Ziffer rechts von der Rundungsstelle: 0–4 abrunden, 5–9 aufrunden.';
+    }
+    return '';
+  }
+
+  /* ---------- Missionen ---------- */
+  var MISSION_TYPES = [
+    ['readNumber', 'writeNumber', 'fixLabel', 'digitValue', 'readNumber', 'writeNumber', 'fixLabel', 'compare'],
+    ['nlPlace', 'nlRead', 'nlBetween', 'nlDistance', 'nlPlace', 'nlRead', 'nlBetween', 'round'],
+    ['stepNeighbor', 'sequence', 'stepNeighbor', 'sequence', 'stepNeighbor', 'stepNeighbor', 'sequence', 'round'],
+    ['decompose', 'compose', 'digitValue', 'decompose', 'compose', 'fixLabel', 'digitValue', 'compose'],
+    ['sort', 'compare', 'pickExtreme', 'compare', 'sort', 'compare', 'pickExtreme', 'round'],
+    ['round', 'round', 'round', 'round', 'round', 'round', 'round', 'stepNeighbor'],
+    null // großer Auftrag: gemischt + Schwächen
+  ];
+  function arrange(types) { // keine zwei gleichen Typen direkt hintereinander, falls möglich
+    for (var tries = 0; tries < 30; tries++) {
+      var a = shuffle(types), ok = true;
+      for (var i = 1; i < a.length; i++) if (a[i] === a[i - 1]) { ok = false; break; }
+      if (ok) return a;
+    }
+    return shuffle(types);
+  }
+  function weakTypes(stats, w) {
+    var res = [];
+    Object.keys(stats || {}).forEach(function (k) {
+      var parts = k.split(':'), st = stats[k];
+      if (w !== undefined && Number(parts[0]) !== w) return;
+      if (!st.recent || st.recent.length < 3) return;
+      var rate = st.recent.reduce(function (x, y) { return x + y; }, 0) / st.recent.length;
+      if (rate < 0.7) res.push({ w: Number(parts[0]), type: parts[1], rate: rate });
+    });
+    return res.sort(function (x, y) { return x.rate - y.rate; });
+  }
+  function buildMission(w, m, typeStats) {
+    var types;
+    if (MISSION_TYPES[m]) {
+      types = MISSION_TYPES[m].slice();
+      // Adaptiv: schwache Typen dieser Mission ersetzen eine Aufgabe
+      var weak = weakTypes(typeStats, w).filter(function (x) { return types.indexOf(x.type) >= 0; });
+      if (weak.length) types[types.length - 1] = weak[0].type;
+    } else {
+      types = ['writeNumber', 'nlPlace', 'stepNeighbor', 'decompose', 'compare', 'round', 'sequence', 'sort'];
+      var wk = weakTypes(typeStats, w).slice(0, 2);
+      types = types.concat(wk.length ? wk.map(function (x) { return x.type; }) : ['round', 'fixLabel']);
+    }
+    return arrange(types).map(function (t) { return generate(t, w); });
+  }
+  function buildTraining(w, area) {
+    var ts = AREA_TYPES[area], list = [];
+    for (var i = 0; i < 8; i++) list.push(ts[i % ts.length]);
+    return arrange(list).map(function (t) { return generate(t, w); });
+  }
+  function buildReview(typeStats, maxWorld) {
+    var weak = weakTypes(typeStats).filter(function (x) { return x.w <= maxWorld; }).slice(0, 4);
+    if (!weak.length) return null;
+    var list = [];
+    for (var i = 0; i < 8; i++) list.push(weak[i % weak.length]);
+    return shuffle(list).map(function (x) { return generate(x.type, x.w); });
+  }
+
+  return {
+    WORLDS: WORLDS, PLACES: PLACES, AREAS: AREAS, TYPE_INFO: TYPE_INFO, AREA_TYPES: AREA_TYPES, MISSION_TYPES: MISSION_TYPES,
+    setRng: setRng, fmt: fmt, words: words, plainWords: plainWords, digitAt: digitAt, place: place, stelle: stelle,
+    partsOf: partsOf, partsText: partsText, roundTo: roundTo, generate: generate, check: check, prompt: prompt, explain: explain,
+    solutionText: solutionText, hint: hint, stepExpr: stepExpr, composeText: composeText, buildMission: buildMission,
+    buildTraining: buildTraining, buildReview: buildReview, weakTypes: weakTypes, inRange: inRange, cmpSign: cmpSign
+  };
+})();
+if (typeof module !== 'undefined') module.exports = WL;
+
+</script>
+<script>
+/* ===== WICHTELWERKSTATT – Spieloberfläche ===== */
+(function () {
+  'use strict';
+  var app = document.getElementById('app');
+  var fmt = WL.fmt;
+  var KEY = 'wichtelwerkstatt.save.v1', BAK = 'wichtelwerkstatt.save.v1.backup';
+  var STICKERS = ['🦌', '⛄', '🎄', '🍪', '🧦', '🔔', '🕯️', '❄️', '🎁', '🧸', '🚂', '🍭', '🦉', '🐧', '🦊', '🐻‍❄️', '🌟', '🎀', '🧤', '🥨', '🍫', '🛷', '🏔️', '🎅'];
+  var DECOS = [
+    { s: 5, id: 'lights', ic: '💡', name: 'Lichterkette am Baum' }, { s: 15, id: 'balls', ic: '🔴', name: 'Weihnachtskugeln' },
+    { s: 30, id: 'snowman', ic: '⛄', name: 'Ein Schneemann' }, { s: 50, id: 'gifts', ic: '🎁', name: 'Geschenke unter dem Baum' },
+    { s: 75, id: 'house', ic: '🏠', name: 'Leuchtende Fenster' }, { s: 105, id: 'sled', ic: '🛷', name: 'Der Wichtelschlitten' },
+    { s: 140, id: 'reindeer', ic: '🦌', name: 'Rentier Rudi' }, { s: 180, id: 'aurora', ic: '🌌', name: 'Polarlichter' },
+    { s: 230, id: 'topstar', ic: '⭐', name: 'Goldener Stern auf dem Baum' }, { s: 290, id: 'fireworks', ic: '🎆', name: 'Sternenfeuerwerk' }
+  ];
+  var WT = [
+    { icon: '🔨', item: '🎁', story: 'In der Wichtelwerkstatt sind die Geschenkeschilder durcheinandergeraten! Hilf mir, alle Zahlen bis 1.000 wieder richtig zu machen.' },
+    { icon: '❄️', item: '❄️', story: 'Im Schneeland zählen die Schneemänner ihre Schneeflocken – bis 10.000! Aber einige Zahlen wurden verwechselt.' },
+    { icon: '🦌', item: '🦌', story: 'Im Rentierland sind die Rentierlisten völlig durcheinander. Hier geht es um große Zahlen bis 100.000!' },
+    { icon: '⭐', item: '⭐', story: 'Der Weihnachtsstern hat seine Zahlenmagie verloren. Nur mit Zahlen bis 1.000.000 kann er wieder leuchten!' }
+  ];
+  var MNAMES = [
+    ['Die verwechselten Schilder', 'Die Schlittenbahn', 'Hüpfende Wichtel', 'Die Stellenwert-Werkbank', 'Das Geschenke-Sortierband', 'Die Rundungs-Rutsche', 'Der große Werkstatt-Auftrag'],
+    ['Schneeflocken-Schilder', 'Die Eisbahn', 'Schneemann-Sprünge', 'Die Iglu-Bausteine', 'Schneebälle sortieren', 'Die Rodelbahn', 'Der große Schneesturm'],
+    ['Die Rentier-Namensschilder', 'Der Rentier-Pfad', 'Rentier-Sprünge', 'Die Futterlager-Tafel', 'Die Rentierlisten', 'Die Huf-Waage', 'Das große Rentier-Rennen'],
+    ['Funkelnde Sternzahlen', 'Die Milchstraße', 'Sternschnuppen-Sprünge', 'Die Sternen-Schatzkammer', 'Die Sternbild-Ordnung', 'Sternenstaub runden', 'Die Zahlenmagie des Sterns']
+  ];
+  var MICONS = ['🏷️', '🛷', '🦘', '🧮', '📦', '🎢', '🏆'];
+  var MTOPIC = ['Zahlen lesen & schreiben', 'Zahlenstrahl', 'Vorgänger, Nachfolger & Zahlenfolgen', 'Stellenwerte & Zerlegen', 'Sortieren & Vergleichen', 'Runden', 'Alles gemischt'];
+  var PRAISE = ['Super gemacht!', 'Genau richtig!', 'Spitze!', 'Wunderbar!', 'Klasse gerechnet!', 'Richtig! Ich mache einen Freudensprung!', 'Du bist eine echte Zahlen-Wichtelin!', 'Toll – das war knifflig!'];
+  var TRYAGAIN = ['Fast!', 'Hmm, noch nicht ganz.', 'Guter Versuch!', 'Nicht schlimm – Fehler helfen beim Lernen!'];
+  var CHEER = ['Du schaffst das!', 'Los geht’s!', 'Schau ganz genau hin.', 'Ich bin gespannt!', 'Nimm dir Zeit – es gibt keine Eile.'];
+  var SAMPLE = [462, 3462, 43462, 643462];
+
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  /* ---------- Speicher ---------- */
+  function defaultState() {
+    return {
+      app: 'wichtelwerkstatt', version: 1, name: '', created: Date.now(), updated: Date.now(),
+      stars: 0, tasks: 0, firstTry: 0, correct: 0, worldsUnlocked: 1, missions: {},
+      worldStats: [0, 1, 2, 3].map(function () { return { a: 0, c: 0 }; }),
+      areaStats: { A: { a: 0, c: 0 }, B: { a: 0, c: 0 }, C: { a: 0, c: 0 }, D: { a: 0, c: 0 }, E: { a: 0, c: 0 }, F: { a: 0, c: 0 } },
+      typeStats: {}, stickers: [], sound: true, active: null, history: [], finale: false, introDone: false
+    };
+  }
+  function nn(x) { return typeof x === 'number' && isFinite(x) && x >= 0 && Math.floor(x) === x; }
+  function validate(o) {
+    if (!o || typeof o !== 'object') return 'Die Datei enthält keinen Spielstand.';
+    if (o.app !== 'wichtelwerkstatt') return 'Das ist kein Wichtelwerkstatt-Spielstand.';
+    if (o.version !== 1) return 'Unbekannte Version des Spielstands.';
+    var s = defaultState();
+    if (typeof o.name !== 'string' || o.name.length > 40) return 'Name ungültig.';
+    s.name = o.name;
+    var nums = ['stars', 'tasks', 'firstTry', 'correct'];
+    for (var i = 0; i < nums.length; i++) { if (!nn(o[nums[i]])) return 'Feld „' + nums[i] + '“ ungültig.'; s[nums[i]] = o[nums[i]]; }
+    if (s.firstTry > s.tasks) return 'Statistik widersprüchlich.';
+    if (!nn(o.worldsUnlocked) || o.worldsUnlocked < 1 || o.worldsUnlocked > 4) return 'Freigeschaltete Welten ungültig.';
+    s.worldsUnlocked = o.worldsUnlocked;
+    if (!o.missions || typeof o.missions !== 'object') return 'Missionen fehlen.';
+    for (var k in o.missions) {
+      if (!/^w[0-3]m[0-6]$/.test(k)) return 'Unbekannte Mission „' + k + '“.';
+      var m = o.missions[k];
+      if (!m || typeof m.done !== 'boolean' || !nn(m.best) || m.best > 3 || !nn(m.plays)) return 'Mission „' + k + '“ ungültig.';
+      s.missions[k] = { done: m.done, best: m.best, plays: m.plays };
+    }
+    if (!Array.isArray(o.worldStats) || o.worldStats.length !== 4) return 'Welt-Statistik ungültig.';
+    for (i = 0; i < 4; i++) { var ws = o.worldStats[i]; if (!ws || !nn(ws.a) || !nn(ws.c) || ws.c > ws.a) return 'Welt-Statistik ungültig.'; s.worldStats[i] = { a: ws.a, c: ws.c }; }
+    if (!o.areaStats || typeof o.areaStats !== 'object') return 'Bereichs-Statistik fehlt.';
+    for (var a in s.areaStats) { var as = o.areaStats[a]; if (!as || !nn(as.a) || !nn(as.c) || as.c > as.a) return 'Bereichs-Statistik ungültig.'; s.areaStats[a] = { a: as.a, c: as.c }; }
+    if (!o.typeStats || typeof o.typeStats !== 'object') return 'Aufgaben-Statistik fehlt.';
+    for (k in o.typeStats) {
+      var p = k.split(':'), ts = o.typeStats[k];
+      if (p.length !== 2 || !/^[0-3]$/.test(p[0]) || !WL.TYPE_INFO[p[1]]) return 'Unbekannter Aufgabentyp „' + k + '“.';
+      if (!ts || !nn(ts.a) || !nn(ts.c) || ts.c > ts.a || !Array.isArray(ts.recent) || ts.recent.length > 20 || !ts.recent.every(function (x) { return x === 0 || x === 1; })) return 'Aufgaben-Statistik ungültig.';
+      s.typeStats[k] = { a: ts.a, c: ts.c, recent: ts.recent.slice() };
+    }
+    if (!Array.isArray(o.stickers) || !o.stickers.every(function (x) { return STICKERS.indexOf(x) >= 0; })) return 'Sticker ungültig.';
+    s.stickers = o.stickers.filter(function (x, i, arr) { return arr.indexOf(x) === i; });
+    if (!Array.isArray(o.history)) return 'Verlauf ungültig.';
+    s.history = o.history.slice(-200).filter(function (h) { return h && nn(h.d) && typeof h.title === 'string'; }).map(function (h) { return { d: h.d, title: String(h.title).slice(0, 80), ok: nn(h.ok) ? h.ok : 0, n: nn(h.n) ? h.n : 0, stars: nn(h.stars) ? h.stars : 0, rating: nn(h.rating) ? Math.min(h.rating, 3) : 0 }; });
+    s.sound = o.sound !== false; s.finale = o.finale === true; s.introDone = o.introDone !== false;
+    s.created = nn(o.created) ? o.created : Date.now(); s.updated = nn(o.updated) ? o.updated : Date.now();
+    s.active = null;
+    return s;
+  }
+  var storageOK = true;
+  function load() {
+    var keys = [KEY, BAK];
+    for (var i = 0; i < keys.length; i++) {
+      try {
+        var raw = localStorage.getItem(keys[i]);
+        if (!raw) continue;
+        var o = JSON.parse(raw), act = o.active, v = validate(o);
+        if (typeof v === 'object') { if (act && Array.isArray(act.tasks) && act.tasks.length) v.active = act; return v; }
+      } catch (e) { }
+    }
+    return defaultState();
+  }
+  function save() {
+    state.updated = Date.now();
+    try {
+      var json = JSON.stringify(state);
+      localStorage.setItem(KEY, json);
+      localStorage.setItem(BAK, json);
+      storageOK = true;
+    } catch (e) { storageOK = false; }
+  }
+  var state = load();
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { }
+  window.addEventListener('pagehide', save);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) save(); });
+
+  /* ---------- Ton ---------- */
+  var actx = null;
+  function tone(freqs, dur, type, gap) {
+    if (!state.sound) return;
+    try {
+      if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume();
+      var t0 = actx.currentTime;
+      freqs.forEach(function (f, i) {
+        var o = actx.createOscillator(), g = actx.createGain();
+        o.type = type || 'sine'; o.frequency.value = f;
+        var st = t0 + i * (gap || 0.09);
+        g.gain.setValueAtTime(0.0001, st); g.gain.exponentialRampToValueAtTime(0.18, st + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, st + dur);
+        o.connect(g); g.connect(actx.destination); o.start(st); o.stop(st + dur + 0.05);
+      });
+    } catch (e) { }
+  }
+  var sfx = {
+    tap: function () { tone([660], 0.08, 'triangle'); },
+    ok: function () { tone([784, 988, 1175, 1568], 0.25, 'triangle', 0.08); },
+    no: function () { tone([392, 349], 0.25, 'sine', 0.15); },
+    win: function () { tone([523, 659, 784, 1047, 784, 1047, 1319], 0.3, 'triangle', 0.12); }
+  };
+
+  /* ---------- Effekte ---------- */
+  function makeSnow() {
+    var s = document.getElementById('snow'), h = '';
+    for (var i = 0; i < 28; i++) h += '<span class="flake" style="left:' + (Math.random() * 100) + '%;font-size:' + (10 + Math.random() * 18) + 'px;animation-duration:' + (8 + Math.random() * 12) + 's;animation-delay:-' + (Math.random() * 20) + 's">❄</span>';
+    s.innerHTML = h;
+  }
+  function burst(x, y, chars) {
+    chars = chars || ['⭐', '✨', '❄️', '🌟'];
+    for (var i = 0; i < 18; i++) {
+      var e = document.createElement('div'); e.className = 'fx'; e.textContent = pick(chars);
+      var ang = Math.random() * Math.PI * 2, dist = 80 + Math.random() * 180;
+      e.style.left = x + 'px'; e.style.top = y + 'px';
+      e.style.setProperty('--dx', Math.cos(ang) * dist + 'px'); e.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+      document.body.appendChild(e);
+      setTimeout((function (el) { return function () { el.remove(); }; })(e), 1200);
+    }
+  }
+
+  /* ---------- Grafiken ---------- */
+  function wichtel(mood, cls) {
+    var eyes = mood === 'happy'
+      ? '<path d="M47 74 q4 -6 8 0" stroke="#3b2a20" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M65 74 q4 -6 8 0" stroke="#3b2a20" stroke-width="3" fill="none" stroke-linecap="round"/>'
+      : '<circle cx="51" cy="73" r="3.4" fill="#3b2a20"/><circle cx="69" cy="73" r="3.4" fill="#3b2a20"/><circle cx="52" cy="72" r="1.1" fill="#fff"/><circle cx="70" cy="72" r="1.1" fill="#fff"/>';
+    var mouth = mood === 'think' ? '<ellipse cx="60" cy="98" rx="4" ry="4.5" fill="#a83232"/>' : '<path d="M52 96 Q60 ' + (mood === 'happy' ? 106 : 102) + ' 68 96" stroke="#a83232" stroke-width="3" fill="' + (mood === 'happy' ? '#e85d5d' : 'none') + '" stroke-linecap="round"/>';
+    var arms = mood === 'happy' ? '<path d="M32 104 L14 80" stroke="#2e8b57" stroke-width="10" stroke-linecap="round"/><path d="M88 104 L106 80" stroke="#2e8b57" stroke-width="10" stroke-linecap="round"/><circle cx="13" cy="78" r="6" fill="#ffd9b8"/><circle cx="107" cy="78" r="6" fill="#ffd9b8"/>'
+      : '<path d="M32 104 L22 126" stroke="#2e8b57" stroke-width="10" stroke-linecap="round"/><path d="M88 104 L98 126" stroke="#2e8b57" stroke-width="10" stroke-linecap="round"/><circle cx="21" cy="128" r="6" fill="#ffd9b8"/><circle cx="99" cy="128" r="6" fill="#ffd9b8"/>';
+    return '<svg class="wichtel ' + (cls || 'bob') + '" viewBox="0 0 120 152" aria-hidden="true"><ellipse cx="60" cy="147" rx="34" ry="5" fill="rgba(0,0,0,.25)"/>' + arms +
+      '<path d="M30 144 Q32 96 60 93 Q88 96 90 144 Z" fill="#2e8b57"/><rect x="31" y="122" width="58" height="8" fill="#6b4423"/><rect x="54" y="120" width="12" height="12" rx="2" fill="#f2c94c"/>' +
+      '<circle cx="60" cy="76" r="22" fill="#ffd9b8"/><circle cx="45" cy="84" r="5" fill="#ffb3b3"/><circle cx="75" cy="84" r="5" fill="#ffb3b3"/>' + eyes +
+      '<path d="M37 84 Q40 122 60 124 Q80 122 83 84 Q72 96 60 93 Q48 96 37 84Z" fill="#fff"/>' + mouth +
+      '<ellipse cx="60" cy="84" rx="8" ry="7" fill="#f4a28c"/>' +
+      '<path d="M33 66 Q40 22 72 5 Q66 32 88 66 Z" fill="#d7263d"/><rect x="30" y="60" width="60" height="11" rx="5.5" fill="#fff"/><circle cx="72" cy="7" r="7" fill="#fff"/></svg>';
+  }
+  function village(stars) {
+    var has = {}; DECOS.forEach(function (d) { has[d.id] = stars >= d.s; });
+    var s = '<svg class="village" viewBox="0 0 800 450" role="img" aria-label="Weihnachtsdorf"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1838"/><stop offset="1" stop-color="#2f5590"/></linearGradient>' +
+      '<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="#3dffb0" stop-opacity="0"/><stop offset=".5" stop-color="#3dffb0" stop-opacity=".7"/><stop offset="1" stop-color="#b25cff" stop-opacity="0"/></linearGradient></defs>' +
+      '<rect width="800" height="450" fill="url(#sky)"/>';
+    if (has.aurora) s += '<path class="twinkle" d="M0 120 C150 40 300 160 450 70 S700 60 800 110 L800 150 C650 110 520 190 400 130 S150 120 0 170Z" fill="url(#aur)"/>';
+    for (var i = 0; i < 22; i++) s += '<circle class="twinkle" style="animation-delay:' + (i * 0.23) + 's" cx="' + ((i * 137) % 800) + '" cy="' + ((i * 53) % 170 + 10) + '" r="' + (1 + i % 3) + '" fill="#fff"/>';
+    s += '<circle cx="690" cy="70" r="34" fill="#fff6d0"/><circle cx="676" cy="62" r="34" fill="#0f1b3d" opacity=".25"/>';
+    if (has.fireworks) [[150, 80, '#ff6b6b'], [560, 60, '#ffd93d'], [330, 40, '#6bcBff']].forEach(function (f, k) { for (var j = 0; j < 12; j++) { var a = j * Math.PI / 6; s += '<line class="twinkle" style="animation-delay:' + k * 0.4 + 's" x1="' + f[0] + '" y1="' + f[1] + '" x2="' + (f[0] + Math.cos(a) * 34) + '" y2="' + (f[1] + Math.sin(a) * 34) + '" stroke="' + f[2] + '" stroke-width="4" stroke-linecap="round"/>'; } });
+    s += '<ellipse cx="200" cy="470" rx="420" ry="150" fill="#dfeeff"/><ellipse cx="650" cy="480" rx="380" ry="160" fill="#f4f9ff"/>';
+    // Haus
+    s += '<rect x="70" y="250" width="180" height="130" fill="#8b4a2b"/><path d="M50 255 L160 175 L270 255Z" fill="#6b2f1f"/><path d="M50 255 L160 175 L270 255 L255 262 L160 192 L65 262Z" fill="#fff"/>';
+    var win = has.house ? '#ffd86b' : '#3b4a66';
+    s += '<rect x="95" y="280" width="44" height="40" rx="4" fill="' + win + '"/><rect x="185" y="280" width="44" height="40" rx="4" fill="' + win + '"/><rect x="140" y="320" width="40" height="60" rx="4" fill="#5a2d17"/><rect x="200" y="190" width="22" height="40" fill="#5a2d17"/>';
+    // Baum
+    s += '<rect x="408" y="360" width="24" height="34" fill="#6b4423"/><path d="M420 150 L500 270 L340 270Z" fill="#1f7a3f"/><path d="M420 200 L520 330 L320 330Z" fill="#1c6e39"/><path d="M420 250 L540 375 L300 375Z" fill="#196233"/>';
+    if (has.lights) { var cols = ['#ffd93d', '#ff6b6b', '#6bcbff', '#a3ff6b']; for (i = 0; i < 18; i++) { var t = i / 17, y = 190 + t * 175, half = 25 + t * 100, x = 420 + Math.sin(i * 1.7) * half * 0.85; s += '<circle class="twinkle" style="animation-delay:' + (i * 0.17) + 's" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="5" fill="' + cols[i % 4] + '"/>'; } }
+    if (has.balls) [[400, 240, '#e74c3c'], [445, 290, '#f1c40f'], [375, 320, '#3498db'], [470, 350, '#e74c3c'], [420, 300, '#9b59b6'], [350, 360, '#f1c40f']].forEach(function (b) { s += '<circle cx="' + b[0] + '" cy="' + b[1] + '" r="11" fill="' + b[2] + '"/><circle cx="' + (b[0] - 3) + '" cy="' + (b[1] - 3) + '" r="3" fill="#fff" opacity=".7"/>'; });
+    if (has.topstar) s += '<path class="twinkle" d="M420 118 l10 22 24 3 -18 16 5 24 -21 -12 -21 12 5 -24 -18 -16 24 -3z" fill="#ffd93d" stroke="#fff3a0" stroke-width="2"/>';
+    if (has.gifts) s += '<rect x="330" y="372" width="40" height="34" fill="#e74c3c"/><rect x="346" y="372" width="8" height="34" fill="#ffd93d"/><rect x="455" y="368" width="48" height="38" fill="#2f7fd1"/><rect x="475" y="368" width="8" height="38" fill="#fff"/><rect x="380" y="385" width="30" height="22" fill="#9b59b6"/>';
+    if (has.snowman) s += '<circle cx="640" cy="360" r="38" fill="#fff"/><circle cx="640" cy="300" r="27" fill="#fff"/><rect x="620" y="262" width="40" height="10" fill="#222"/><rect x="627" y="236" width="26" height="28" fill="#222"/><circle cx="631" cy="296" r="3" fill="#222"/><circle cx="649" cy="296" r="3" fill="#222"/><path d="M640 303 l18 4 -18 4z" fill="#ff8c1a"/><path d="M615 325 q25 12 50 0" stroke="#d7263d" stroke-width="8" fill="none"/>';
+    if (has.sled) s += '<path d="M200 400 h110 q12 0 12 -12 v-18 h-122z" fill="#c0392b"/><path d="M190 414 h130 q16 0 16 -16" stroke="#6b4423" stroke-width="6" fill="none"/><rect x="215" y="352" width="34" height="22" fill="#2e8b57"/><rect x="258" y="345" width="30" height="28" fill="#f1c40f"/>';
+    if (has.reindeer) s += '<text x="700" y="425" font-size="72">🦌</text>';
+    s += '</svg>';
+    return s;
+  }
+
+  /* ---------- UI-Zustand ---------- */
+  var ui = { screen: state.introDone ? 'hub' : 'intro', w: 0 };
+  function resetTaskUI() { ui.input = ''; ui.inputs = []; ui.act = 0; ui.sel = null; ui.placed = []; ui.nlPos = null; ui.phase = 'answer'; ui.wrongOpts = []; ui.mood = 'normal'; ui.bubble = pick(CHEER); ui.bcls = ''; }
+  function name() { return state.name || 'Helferin'; }
+  function header(title, back, extra) {
+    return '<header class="bar">' + (back ? '<button class="ib" data-act="' + back + '" aria-label="Zurück">⬅︎</button>' : '') +
+      '<div class="title">' + title + '</div>' + (extra || '') + '<div class="starcount">⭐ ' + state.stars + '</div>' +
+      '<button class="ib" data-act="sound" aria-label="Ton">' + (state.sound ? '🔊' : '🔈') + '</button></header>';
+  }
+  function missionKey(w, m) { return 'w' + w + 'm' + m; }
+  function mDone(w, m) { var r = state.missions[missionKey(w, m)]; return !!(r && r.done); }
+  function mUnlocked(w, m) { return w < state.worldsUnlocked && (m === 0 || mDone(w, m - 1)); }
+  function worldDone(w) { var c = 0; for (var m = 0; m < 7; m++) if (mDone(w, m)) c++; return c; }
+  function starsTxt(n) { var s = ''; for (var i = 0; i < 3; i++) s += i < n ? '⭐' : '<span style="opacity:.25">⭐</span>'; return s; }
+
+  /* ---------- Bildschirme ---------- */
+  function rIntro() {
+    app.innerHTML = '<div class="screen fade"><div class="result">' + wichtel('happy') +
+      '<div class="panel"><h2 style="margin-top:0">Hallo! Ich bin Wichtel Fridolin.</h2><p>In der Weihnachtswerkstatt ist alles durcheinandergeraten: Geschenke sind falsch beschriftet, Zahlen wurden verwechselt, die Rentierlisten sind ein einziges Chaos – und der Weihnachtsstern hat seine Zahlenmagie verloren!</p><p>Kannst du mir helfen, alles vor Weihnachten zu retten? Wie heißt du?</p>' +
+      '<input id="nameIn" maxlength="20" placeholder="Dein Name" autocomplete="off" autocorrect="off"></div>' +
+      '<button class="btn primary" data-act="introGo" style="min-width:260px">Ich helfe dir! 🎄</button></div></div>';
+  }
+  function rHub() {
+    var A = state.active;
+    var weak = WL.weakTypes(state.typeStats).filter(function (x) { return x.w < state.worldsUnlocked; });
+    var greet = A ? 'Willkommen zurück, ' + esc(name()) + '! Wir waren mitten in einer Mission.' :
+      state.finale ? 'Dank dir leuchtet der Weihnachtsstern wieder, ' + esc(name()) + '! Du kannst jederzeit weiter üben und Sterne sammeln.' :
+        'Hallo ' + esc(name()) + '! Wohin reisen wir heute?';
+    var h = '<div class="screen fade">' + header('Wichtelwerkstatt', null, '<button class="ib" data-act="parents" aria-label="Elternbereich">🔒</button>') +
+      '<div class="hubtop">' + wichtel('normal') + '<div class="bubble">' + greet + '</div></div>';
+    if (A) h += '<div style="padding:6px 18px"><button class="btn gold" data-act="resume" style="width:100%">▶️ Mission fortsetzen: ' + esc(A.title) + ' (' + (A.idx + 1) + '/' + A.tasks.length + ')</button></div>';
+    h += '<div class="worlds">';
+    WL.WORLDS.forEach(function (W, w) {
+      var lock = w >= state.worldsUnlocked, d = worldDone(w);
+      h += '<button class="wcard wc' + w + (lock ? ' locked' : '') + '" data-act="world" data-w="' + w + '">' + (lock ? '<span class="lock">🔒</span>' : (d === 7 ? '<span class="lock">✅</span>' : '')) +
+        '<div class="big">' + WT[w].icon + '</div><div><div class="nm">' + W.name + '</div><div class="sub">Zahlen bis ' + fmt(W.max) + '</div>' +
+        '<div class="pbar"><i style="width:' + (d / 7 * 100) + '%"></i></div><div class="sub">' + (lock ? 'Noch verschlossen' : d + ' von 7 Missionen') + '</div></div></button>';
+    });
+    h += '</div><div class="hubbtns"><button class="btn" data-act="village">🏡 Weihnachtsdorf</button><button class="btn" data-act="album">📒 Sticker-Album (' + state.stickers.length + '/' + STICKERS.length + ')</button><button class="btn" data-act="training">🎯 Freies Training</button>' +
+      (weak.length ? '<button class="btn gold" data-act="review">🔁 Wichtels Wiederholung</button>' : '') + '</div></div>';
+    app.innerHTML = h;
+  }
+  function rWorld() {
+    var w = ui.w, W = WL.WORLDS[w];
+    var h = '<div class="screen theme-w' + w + ' fade">' + header(WT[w].icon + ' ' + W.name, 'hub') +
+      '<div class="hubtop">' + wichtel('normal') + '<div class="bubble">' + WT[w].story + '</div></div><div class="path">';
+    for (var m = 0; m < 7; m++) {
+      var un = mUnlocked(w, m), r = state.missions[missionKey(w, m)], next = un && !(r && r.done);
+      h += '<button class="mnode' + (un ? '' : ' locked') + (next ? ' next' : '') + (m === 6 ? ' boss' : '') + '" data-act="mission" data-m="' + m + '">' +
+        '<div class="ic">' + (un ? MICONS[m] : '🔒') + '</div><div class="t">' + (m + 1) + '. ' + MNAMES[w][m] + '</div><div style="font-size:16px;opacity:.8">' + MTOPIC[m] + '</div><div class="st">' + starsTxt(r ? r.best : 0) + '</div></button>';
+    }
+    app.innerHTML = h + '</div></div>';
+  }
+  function missionIntro(w, m) {
+    var W = WL.WORLDS[w], n = SAMPLE[w];
+    switch (m) {
+      case 0: return 'Große Zahlen liest du in Teilen. Beispiel: „' + WL.plainWords(n) + '“ = ' + fmt(n) + '. Achte auf Nullen – fehlende Stellen werden mit 0 gefüllt!';
+      case 1: var s = W.nlSteps[W.nlSteps.length - 1]; return 'Am Zahlenstrahl ist der Abstand zwischen zwei Strichen immer gleich. Geht der Strahl von 0 bis ' + fmt(10 * s) + ' und hat 10 Abschnitte, ist jeder Strich ' + fmt(s) + ' wert.';
+      case 2: var st = W.steps[W.steps.length - 2], base = Math.floor(n / (st * 10)) * st * 10 + 3 * st; return 'Bei Sprüngen verändert sich genau eine Stelle. Beispiel: ' + fmt(base) + ' − ' + fmt(st) + ' = ' + fmt(base - st) + '. Hier wird die ' + WL.stelle(st) + ' um 1 kleiner.';
+      case 3: return 'Jede Ziffer hat ihren Platz. Beispiel: ' + fmt(n) + ' = ' + WL.partsOf(n).filter(function (p) { return p.d; }).map(function (p) { return fmt(p.d * p.v); }).join(' + ') + '.';
+      case 4: return 'Zahlen vergleichst du von links nach rechts. Die erste Stelle, die verschieden ist, entscheidet. Die Spitze von < und > zeigt immer zur kleineren Zahl.';
+      case 5: var P = W.roundPlaces[1], q = P / 10, d = WL.digitAt(n, q); return 'Rundungsregel: Schau auf die Ziffer rechts von der Rundungsstelle. Bei 0–4 rundest du ab, bei 5–9 auf. Beispiel: ' + fmt(n) + ' auf ' + WL.place(P).n + ': An der ' + WL.stelle(q) + ' steht ' + d + ' → ' + (d <= 4 ? 'abrunden' : 'aufrunden') + ' → ' + fmt(WL.roundTo(n, P)) + '.';
+      case 6: return 'Der große Auftrag! Hier kommt alles gemischt – und ich habe mir gemerkt, was dir noch schwerfällt. Das üben wir extra!';
+    }
+  }
+  function startMission(w, m) {
+    var tasks = WL.buildMission(w, m, state.typeStats);
+    state.active = { mode: 'mission', w: w, m: m, title: MNAMES[w][m], tasks: tasks, idx: 0, tries: 0, firstOk: 0, earned: 0, extra: 0, base: tasks.length };
+    save(); resetTaskUI(); ui.screen = 'play'; render();
+  }
+  function rMissionIntro() {
+    var w = ui.w, m = ui.m;
+    app.innerHTML = '<div class="screen theme-w' + w + ' fade">' + header(MNAMES[w][m], 'backworld') + '<div class="result">' + wichtel('happy') +
+      '<div class="panel"><h2 style="margin-top:0">' + MICONS[m] + ' Mission ' + (m + 1) + ': ' + MNAMES[w][m] + '</h2><p><b>Thema:</b> ' + MTOPIC[m] + ' (Zahlen bis ' + fmt(WL.WORLDS[w].max) + ')</p><p>💡 ' + missionIntro(w, m) + '</p><p style="font-size:17px;opacity:.75">Etwa ' + (m === 6 ? 10 : 8) + ' Aufgaben · Für jede richtige Antwort gibt es einen Stern. Fehler sind erlaubt!</p></div>' +
+      '<button class="btn primary" data-act="go" style="min-width:260px">Mission starten 🚀</button></div></div>';
+  }
+
+  /* ---------- Aufgaben ---------- */
+  function cur() { var A = state.active; return A && A.tasks[A.idx]; }
+  function nlSVG(t, mode) {
+    var X = function (i) { return 60 + i * 88; }, s = '<svg class="nl" viewBox="0 0 1000 230" id="nl">';
+    s += '<rect x="0" y="0" width="1000" height="230" fill="transparent"/><line x1="40" y1="140" x2="965" y2="140" stroke="#1d2340" stroke-width="6" stroke-linecap="round"/><path d="M965 128 l22 12 -22 12z" fill="#1d2340"/>';
+    for (var i = 0; i <= 10; i++) { var L = (i % 5 === 0) ? 26 : 16; s += '<line x1="' + X(i) + '" y1="' + (140 - L) + '" x2="' + X(i) + '" y2="' + (140 + L) + '" stroke="#1d2340" stroke-width="' + (i % 5 === 0 ? 5 : 3.5) + '"/>'; }
+    s += '<text x="' + (X(0) - 22) + '" y="200" font-size="32" font-weight="800" text-anchor="start" fill="#1d2340">' + fmt(t.a) + '</text><text x="' + (X(10) + 30) + '" y="200" font-size="32" font-weight="800" text-anchor="end" fill="#1d2340">' + fmt(t.a + 10 * t.s) + '</text>';
+    if (mode === 'read') s += '<text x="' + X(t.ti) + '" y="95" font-size="56" text-anchor="middle">⬇️</text>';
+    if (mode === 'dist') s += '<text x="' + X(t.i) + '" y="100" font-size="54" text-anchor="middle">🔔</text><text x="' + X(t.j) + '" y="100" font-size="54" text-anchor="middle">⭐</text>';
+    if (mode === 'between') { var bi = (t.X - t.a) / t.s, bj = (t.Y - t.a) / t.s; s += '<rect x="' + X(bi) + '" y="128" width="' + (X(bj) - X(bi)) + '" height="24" fill="#ffcf3f" opacity=".7" rx="8"/><text x="' + X(bi) + '" y="100" font-size="28" font-weight="800" text-anchor="middle">' + fmt(t.X) + '</text><text x="' + X(bj) + '" y="100" font-size="28" font-weight="800" text-anchor="middle">' + fmt(t.Y) + '</text>'; }
+    if (mode === 'place') {
+      var px = X(ui.nlPos === null ? 0 : ui.nlPos);
+      s += '<g id="nlm"' + (ui.nlPos === null ? ' style="display:none"' : '') + '><text id="nlmT" x="' + px + '" y="104" font-size="64" text-anchor="middle">🛷</text><circle id="nlmC" cx="' + px + '" cy="140" r="12" fill="#d7263d"/></g>';
+      if (ui.nlPos === null) s += '<text id="nlHint" x="500" y="60" font-size="26" text-anchor="middle" fill="#556">Tippe auf den Zahlenstrahl oder ziehe den Schlitten</text>';
+      if (ui.phase === 'done' && !ui.lastOk) s += '<text x="' + X(t.ti) + '" y="50" font-size="40" text-anchor="middle">⭐</text><text x="' + X(t.ti) + '" y="224" font-size="24" font-weight="800" text-anchor="middle" fill="#2e8b57">' + fmt(t.target) + '</text>';
+    }
+    return '<div class="nlwrap">' + s + '</svg></div>';
+  }
+  function padHTML() {
+    return '<div class="pad">' + [1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (d) { return '<button data-act="key" data-k="' + d + '">' + d + '</button>'; }).join('') +
+      '<button class="fn" data-act="del" aria-label="Löschen">⌫</button><button data-act="key" data-k="0">0</button><button class="fn" data-act="clr" aria-label="Alles löschen">✖︎</button></div>';
+  }
+  function displayHTML() { return '<div class="display' + (ui.input === '' ? ' empty' : '') + '">' + (ui.input === '' ? '?' : fmt(Number(ui.input))) + '</div>'; }
+  function fieldHTML(i, val) { return '<button class="field' + (ui.act === i ? ' act' : '') + '" data-act="field" data-i="' + i + '">' + (val === '' || val === undefined ? '?' : (ui.fieldDigits ? val : fmt(Number(val)))) + '</button>'; }
+  function hlNumber(n, pv) {
+    var s = fmt(n), digitsRight = Math.round(Math.log10(pv)), out = '', cnt = 0;
+    for (var i = s.length - 1; i >= 0; i--) { var c = s[i]; if (c === '.') { out = c + out; continue; } out = (cnt === digitsRight ? '<span class="hl">' + c + '</span>' : c) + out; cnt++; }
+    return out;
+  }
+  function taskHTML(t) {
+    var v = '', a = '', locked = ui.phase === 'done';
+    ui.fieldDigits = t.kind === 'table';
+    switch (t.type) {
+      case 'readNumber': v = '<div class="gift"><div class="lbl">' + WL.words(t.n) + '</div></div>'; break;
+      case 'writeNumber': v = '<div class="gift"><div class="lbl">' + WL.words(t.n) + '</div></div>'; break;
+      case 'fixLabel': v = '<div class="gift"><div class="lbl wrong">' + fmt(t.wrong) + '</div></div><table class="pv"><tr>' + WL.partsOf(t.n).map(function (p) { return '<th>' + p.s + '</th>'; }).join('') + '</tr><tr>' + WL.partsOf(t.n).map(function (p) { return '<td><div class="field" style="border-style:solid">' + p.d + '</div></td>'; }).join('') + '</tr></table>'; break;
+      case 'digitValue': v = '<div class="bignum">' + hlNumber(t.n, t.pv) + '</div>'; break;
+      case 'nlPlace': v = nlSVG(t, 'place'); break;
+      case 'nlRead': v = nlSVG(t, 'read'); break;
+      case 'nlDistance': v = nlSVG(t, 'dist'); break;
+      case 'nlBetween': v = nlSVG(t, 'between'); break;
+      case 'stepNeighbor': v = '<div class="bignum">' + (t.step === 1 ? (t.dir < 0 ? '? ← ' + fmt(t.n) : fmt(t.n) + ' → ?') : WL.stepExpr(t)) + '</div><div style="font-size:44px">🦌' + (t.dir < 0 ? '⬅️' : '➡️') + '</div>'; break;
+      case 'compose': v = '<div class="chips">' + WL.composeText(t).split(' + ').map(function (p) { return '<span class="chip">' + p + '</span>'; }).join('<span style="font-size:30px;font-weight:900">+</span>') + '</div>'; break;
+      case 'round': v = '<div class="bignum">' + fmt(t.n) + '</div><div style="font-size:20px">auf <b>' + WL.place(t.P).n + '</b> runden</div>'; break;
+    }
+    switch (t.kind) {
+      case 'choice':
+        var isGift = t.type === 'pickExtreme';
+        a = '<div class="options">' + t.options.map(function (o) {
+          var cls = 'opt' + (isGift ? ' giftopt' : '') + (ui.wrongOpts.indexOf(o) >= 0 ? ' wrong' : '') + (locked && o === t.answer ? ' right' : '');
+          return '<button class="' + cls + '" data-act="choose" data-v="' + o + '"' + (locked ? ' disabled' : '') + '>' + (isGift ? '🎁 ' : '') + fmt(o) + '</button>';
+        }).join('') + '</div>'; break;
+      case 'input': a = '<div class="answerzone">' + displayHTML() + padHTML() + '</div>'; break;
+      case 'multi':
+        var hi = 0;
+        a = '<div class="seq">' + t.seq.map(function (x, i) {
+          var part = t.hidden.indexOf(i) >= 0 ? fieldHTML(hi, ui.inputs[hi++]) : '<span class="known">' + fmt(x) + '</span>';
+          return (i ? '<span class="arr">➜</span>' : '') + part;
+        }).join('') + '</div><div class="answerzone">' + padHTML() + '</div>'; break;
+      case 'table':
+        a = '<table class="pv"><tr>' + t.cols.map(function (v) { return '<th>' + WL.place(v).s + '</th>'; }).join('') + '</tr><tr>' + t.cols.map(function (v, i) { return '<td>' + fieldHTML(i, ui.inputs[i]) + '</td>'; }).join('') + '</tr></table><div class="answerzone">' + padHTML() + '</div>'; break;
+      case 'compare':
+        var right = t.rForm === 'parts' ? WL.partsText(t.R, false).split(', ').join(' + ') : fmt(t.R);
+        a = '<div class="cmp"><div class="bignum">' + fmt(t.L) + '</div><div class="slot">' + (ui.sel || '') + '</div><div class="bignum"' + (t.rForm === 'parts' ? ' style="font-size:clamp(22px,3vw,34px)"' : '') + '>' + right + '</div></div><div class="cmpbtns">' +
+          ['<', '=', '>'].map(function (c) { return '<button class="opt' + (ui.wrongOpts.indexOf(c) >= 0 ? ' wrong' : '') + (locked && c === t.answer ? ' right' : '') + '" data-act="cmp" data-v="' + c + '"' + (locked ? ' disabled' : '') + '>' + c.replace('<', '&lt;').replace('>', '&gt;') + '</button>'; }).join('') + '</div>'; break;
+      case 'sort':
+        a = '<div style="font-weight:800">🏬 Lager – tippe die Geschenke in der richtigen Reihenfolge an:</div><div class="store">' + t.items.map(function (x, i) { return ui.placed.indexOf(i) >= 0 ? '' : '<button class="box" data-act="put" data-i="' + i + '">' + fmt(x) + '</button>'; }).join('') + '</div>' +
+          '<div style="font-weight:800">🛷 Schlitten (' + (t.dir === 'asc' ? 'kleinste ➜ größte' : 'größte ➜ kleinste') + ') – zum Zurücklegen antippen:</div><div class="sled">' + ui.placed.map(function (i, k) { return '<button class="box" data-act="unput" data-k="' + k + '"><small>' + (k + 1) + '.</small>' + fmt(t.items[i]) + '</button>'; }).join('') + '</div>'; break;
+    }
+    return '<div class="prompt">' + WL.prompt(t) + '</div><div class="visual">' + v + '</div>' + a;
+  }
+  function answerReady(t) {
+    switch (t.kind) {
+      case 'input': return ui.input !== '';
+      case 'multi': return ui.inputs.length === t.hidden.length && ui.inputs.every(function (x) { return x !== '' && x !== undefined; });
+      case 'table': return ui.inputs.length === t.cols.length && ui.inputs.every(function (x) { return x !== '' && x !== undefined; });
+      case 'sort': return ui.placed.length === t.items.length;
+      case 'nl': return ui.nlPos !== null;
+    }
+    return false;
+  }
+  function getAnswer(t) {
+    switch (t.kind) {
+      case 'input': return Number(ui.input);
+      case 'multi': case 'table': return ui.inputs.map(Number);
+      case 'sort': return ui.placed.map(function (i) { return t.items[i]; });
+      case 'nl': return ui.nlPos;
+      default: return ui.sel;
+    }
+  }
+  function rPlay() {
+    var A = state.active, t = cur();
+    if (!t) { ui.screen = 'hub'; return render(); }
+    var w = t.w, prog = '';
+    for (var i = 0; i < A.tasks.length; i++) prog += '<span class="' + (i < A.idx ? 'done' : i === A.idx ? 'cur' : '') + '">' + (i < A.idx ? '🎁' : i === A.idx ? '🎀' : '📦') + '</span>';
+    var act = '';
+    if (ui.phase === 'answer') act = '<button class="btn small" data-act="hint">💡 Tipp</button>' + (t.kind === 'choice' || t.kind === 'compare' ? '' : '<button class="btn primary" data-act="check"' + (answerReady(t) ? '' : ' disabled') + '>Prüfen ✔︎</button>');
+    else if (ui.phase === 'retry') act = '<button class="btn gold" data-act="retry">Nochmal versuchen 🔁</button>';
+    else act = '<button class="btn primary" data-act="next">Weiter ➜</button>';
+    app.innerHTML = '<div class="screen theme-w' + w + '"><div class="top"><button class="ib" data-act="pause" aria-label="Pause">⏸</button><div class="prog">' + prog + '</div><div class="starcount">⭐ ' + state.stars + '</div></div>' +
+      '<div class="playgrid"><aside class="guide">' + wichtel(ui.mood, ui.mood === 'happy' ? 'jump' : ui.mood === 'think' ? 'shake' : 'bob') + '<div class="bubble ' + ui.bcls + '">' + ui.bubble + '</div></aside>' +
+      '<main class="card" id="card">' + taskHTML(t) + '</main></div><footer class="actions">' + act + '</footer></div>';
+    var svg = document.getElementById('nl');
+    if (svg && t.kind === 'nl' && ui.phase === 'answer') bindNL(svg);
+  }
+  function nlIndexFrom(svg, ev) { var r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * 1000; return Math.max(0, Math.min(10, Math.round((x - 60) / 88))); }
+  function bindNL(svg) {
+    var down = false;
+    function upd(ev) {
+      var i = nlIndexFrom(svg, ev); if (i === ui.nlPos) return;
+      ui.nlPos = i; sfx.tap();
+      var x = 60 + i * 88, g = document.getElementById('nlm');
+      g.style.display = ''; document.getElementById('nlmT').setAttribute('x', x); document.getElementById('nlmC').setAttribute('cx', x);
+      var hn = document.getElementById('nlHint'); if (hn) hn.style.display = 'none';
+      var b = document.querySelector('[data-act="check"]'); if (b) b.disabled = false;
+    }
+    svg.addEventListener('pointerdown', function (e) { e.preventDefault(); down = true; try { svg.setPointerCapture(e.pointerId); } catch (er) { } upd(e); });
+    svg.addEventListener('pointermove', function (e) { if (down) upd(e); });
+    svg.addEventListener('pointerup', function () { down = false; });
+    svg.addEventListener('pointercancel', function () { down = false; });
+  }
+  function recordFirst(t, ok) {
+    state.tasks++; if (ok) state.firstTry++;
+    var ws = state.worldStats[t.w]; ws.a++; if (ok) ws.c++;
+    var as = state.areaStats[WL.TYPE_INFO[t.type].area]; as.a++; if (ok) as.c++;
+    var k = t.w + ':' + t.type, ts = state.typeStats[k] || (state.typeStats[k] = { a: 0, c: 0, recent: [] });
+    ts.a++; if (ok) ts.c++; ts.recent.push(ok ? 1 : 0); if (ts.recent.length > 8) ts.recent.shift();
+  }
+  function submit(g) {
+    var A = state.active, t = cur();
+    if (!t || ui.phase !== 'answer') return;
+    var ok = WL.check(t, g), first = A.tries === 0;
+    if (first) recordFirst(t, ok);
+    if (ok) {
+      state.stars++; state.correct++; A.earned++; if (first) A.firstOk++;
+      ui.phase = 'done'; ui.lastOk = true; ui.mood = 'happy'; ui.bcls = 'good';
+      ui.bubble = pick(PRAISE) + (first ? '' : ' Beim zweiten Versuch geschafft – stark!') + ' ⭐';
+      sfx.ok();
+      setTimeout(function () { var c = document.getElementById('card'); if (c) { var r = c.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2); } }, 30);
+    } else {
+      A.tries++;
+      if (first && A.extra < 2) { A.tasks.push(WL.generate(t.type, t.w)); A.extra++; }
+      ui.mood = 'think'; ui.bcls = 'warn'; sfx.no();
+      if (A.tries >= 2) { ui.phase = 'done'; ui.lastOk = false; ui.bubble = 'Das war knifflig! ' + WL.explain(t, g, true) + ' So eine Aufgabe üben wir gleich noch einmal.'; }
+      else { ui.phase = 'retry'; ui.bubble = pick(TRYAGAIN) + ' ' + WL.explain(t, g, false); if (t.kind === 'choice' || t.kind === 'compare') ui.wrongOpts.push(g); }
+    }
+    save(); rPlay();
+  }
+  function next() {
+    var A = state.active; A.idx++; A.tries = 0; resetTaskUI();
+    if (A.idx >= A.tasks.length) return finish();
+    save(); rPlay();
+  }
+  function finish() {
+    var A = state.active, total = A.tasks.length, ratio = A.firstOk / total;
+    var rating = ratio >= 0.85 ? 3 : ratio >= 0.6 ? 2 : 1;
+    var res = { earned: A.earned, rating: rating, ok: A.firstOk, total: total, mode: A.mode, w: A.w, m: A.m, sticker: null, decos: [], world: false, finale: false };
+    var before = state.stars - A.earned;
+    if (A.mode === 'mission') {
+      var k = missionKey(A.w, A.m), r = state.missions[k] || { done: false, best: 0, plays: 0 };
+      r.done = true; r.best = Math.max(r.best, rating); r.plays++; state.missions[k] = r;
+      if (A.m === 6 && A.w < 3 && state.worldsUnlocked === A.w + 1) { state.worldsUnlocked++; res.world = true; }
+      if (A.m === 6 && A.w === 3 && !state.finale) { state.finale = true; res.finale = true; }
+    }
+    if (A.mode !== 'training') {
+      var free = STICKERS.filter(function (s) { return state.stickers.indexOf(s) < 0; });
+      if (free.length) { res.sticker = pick(free); state.stickers.push(res.sticker); }
+    }
+    DECOS.forEach(function (d) { if (before < d.s && state.stars >= d.s) res.decos.push(d); });
+    state.history.push({ d: Date.now(), title: A.title, ok: A.firstOk, n: total, stars: A.earned, rating: rating });
+    if (state.history.length > 200) state.history.shift();
+    state.active = null; save();
+    ui.result = res; ui.opened = false; ui.screen = 'result'; sfx.win(); render();
+  }
+  function rResult() {
+    var r = ui.result, h = '<div class="screen ' + (r.w !== undefined ? 'theme-w' + r.w : '') + ' fade">' + header('Mission geschafft!', null) + '<div class="result">';
+    if (r.finale) h += '<div class="panel" style="background:#fff6d0"><h2 style="margin:0">🌟 Der Weihnachtsstern leuchtet wieder! 🌟</h2><p>Dank dir, ' + esc(name()) + ', ist Weihnachten gerettet! Alle Welten bleiben offen – du kannst weiter Sterne sammeln und dein Weihnachtsdorf schmücken.</p></div>';
+    h += wichtel('happy', 'jump') + '<div class="rstars">' + [0, 1, 2].map(function (i) { return i < r.rating ? '⭐' : '<span class="off">⭐</span>'; }).join('') + '</div>' +
+      '<div class="panel"><b>' + r.ok + ' von ' + r.total + '</b> Aufgaben gleich beim ersten Versuch richtig · <b>+' + r.earned + ' ⭐</b> gesammelt' +
+      (r.world ? '<p style="font-size:22px">🔓 <b>Neue Welt freigeschaltet: ' + WT[r.w + 1].icon + ' ' + WL.WORLDS[r.w + 1].name + '!</b></p>' : '') +
+      r.decos.map(function (d) { return '<p>🏡 Dein Weihnachtsdorf bekommt: <b>' + d.ic + ' ' + d.name + '</b></p>'; }).join('') + '</div>';
+    if (r.sticker) h += ui.opened ? '<div class="reveal">' + r.sticker + '</div><div>Neuer Sticker für dein Album!</div>' : '<button class="present" data-act="open" aria-label="Geschenk öffnen">🎁</button><div>Tippe auf das Geschenk!</div>';
+    h += '<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">';
+    if (r.mode === 'mission') {
+      h += '<button class="btn" data-act="again">🔁 Nochmal spielen</button>';
+      if (r.m < 6) h += '<button class="btn primary" data-act="nextm">Nächste Mission ➜</button>';
+      else if (r.world) h += '<button class="btn primary" data-act="toworld" data-w="' + (r.w + 1) + '">Zur neuen Welt ➜</button>';
+    }
+    h += '<button class="btn" data-act="hub">🗺️ Zur Karte</button></div></div></div>';
+    app.innerHTML = h;
+  }
+  function rVillage() {
+    var nx = DECOS.filter(function (d) { return state.stars < d.s; })[0];
+    app.innerHTML = '<div class="screen fade">' + header('🏡 Weihnachtsdorf', 'hub') + '<div style="padding:8px 18px">' + village(state.stars) + '</div>' +
+      '<div class="hubtop">' + wichtel('happy') + '<div class="bubble">' + (nx ? 'Mit jedem Stern wird unser Dorf schöner! Noch <b>' + (nx.s - state.stars) + ' ⭐</b> bis: ' + nx.ic + ' ' + nx.name + '.' : 'Das Dorf ist komplett geschmückt! Du bist die beste Helferin der Welt!') + '</div></div>' +
+      '<div class="decolist">' + DECOS.map(function (d) { return '<div class="deco' + (state.stars >= d.s ? '' : ' off') + '"><span style="font-size:32px">' + (state.stars >= d.s ? d.ic : '🔒') + '</span><span>' + d.name + '<br><small>' + d.s + ' ⭐</small></span></div>'; }).join('') + '</div></div>';
+  }
+  function rAlbum() {
+    app.innerHTML = '<div class="screen fade">' + header('📒 Sticker-Album', 'hub') + '<div class="hubtop">' + wichtel('normal') + '<div class="bubble">Nach jeder geschafften Mission gibt es ein Geschenk mit einem Sticker. Du hast schon <b>' + state.stickers.length + ' von ' + STICKERS.length + '</b>!</div></div>' +
+      '<div class="album">' + STICKERS.map(function (s) { return state.stickers.indexOf(s) >= 0 ? '<div class="stk">' + s + '</div>' : '<div class="stk off">?</div>'; }).join('') + '</div></div>';
+  }
+  function rTraining() {
+    if (ui.tw === undefined || ui.tw >= state.worldsUnlocked) ui.tw = state.worldsUnlocked - 1;
+    var h = '<div class="screen theme-w' + ui.tw + ' fade">' + header('🎯 Freies Training', 'hub') + '<h2 class="white">1. Zahlenraum wählen</h2><div class="trainsel">';
+    WL.WORLDS.forEach(function (W, w) { h += '<button class="btn' + (ui.tw === w ? ' on gold' : '') + '" data-act="tw" data-w="' + w + '"' + (w < state.worldsUnlocked ? '' : ' disabled') + '>' + WT[w].icon + ' bis ' + fmt(W.max) + '</button>'; });
+    h += '</div><h2 class="white">2. Thema wählen</h2><div class="hubbtns">';
+    Object.keys(WL.AREAS).forEach(function (a) { h += '<button class="btn" data-act="train" data-a="' + a + '">' + WL.AREAS[a] + '</button>'; });
+    app.innerHTML = h + '</div></div>';
+  }
+  function startTraining(area) {
+    var tasks = WL.buildTraining(ui.tw, area);
+    state.active = { mode: 'training', w: ui.tw, title: 'Training: ' + WL.AREAS[area], tasks: tasks, idx: 0, tries: 0, firstOk: 0, earned: 0, extra: 0, base: tasks.length };
+    save(); resetTaskUI(); ui.screen = 'play'; render();
+  }
+  function startReview() {
+    var tasks = WL.buildReview(state.typeStats, state.worldsUnlocked - 1);
+    if (!tasks) return;
+    state.active = { mode: 'review', w: tasks[0].w, title: 'Wichtels Wiederholung', tasks: tasks, idx: 0, tries: 0, firstOk: 0, earned: 0, extra: 0, base: tasks.length };
+    save(); resetTaskUI(); ui.bubble = 'Diese Aufgaben waren beim letzten Mal knifflig. Wir üben sie zusammen!'; ui.screen = 'play'; render();
+  }
+
+  /* ---------- Elternbereich ---------- */
+  function pct(c, a) { return a ? Math.round(c / a * 100) : 0; }
+  function bar(label, c, a) { var p = pct(c, a), col = p >= 80 ? '#3cb371' : p >= 60 ? '#f1c40f' : '#e67e22'; return '<div class="brow"><span>' + label + '</span><div class="bt"><i style="width:' + (a ? p : 0) + '%;background:' + col + '"></i></div><span>' + (a ? p + ' % (' + c + '/' + a + ')' : '–') + '</span></div>'; }
+  function rParents() {
+    var done = Object.keys(state.missions).filter(function (k) { return state.missions[k].done; }).length;
+    var weak = WL.weakTypes(state.typeStats);
+    var standalone = window.navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+    var h = '<div class="screen parents fade">' + header('👪 Elternbereich', 'hub') + '<div class="pwrap">';
+    h += '<div class="tiles">' + [
+      [done + ' / 28', 'Absolvierte Missionen'], [state.tasks, 'Bearbeitete Aufgaben'], [state.firstTry, 'Beim 1. Versuch richtig'], [state.correct, 'Insgesamt richtig (inkl. 2. Versuch)'],
+      [pct(state.firstTry, state.tasks) + ' %', 'Trefferquote (1. Versuch)'], [state.stars, 'Gesammelte Sterne'], [state.worldsUnlocked + ' / 4', 'Freigeschaltete Welten'], [state.stickers.length + ' / ' + STICKERS.length, 'Sticker']
+    ].map(function (x) { return '<div class="tile"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>'; }).join('') + '</div>';
+    h += '<div class="sec"><h3>Geübte Zahlenräume</h3>' + WL.WORLDS.map(function (W, w) { return bar(W.name + ' (bis ' + fmt(W.max) + ')', state.worldStats[w].c, state.worldStats[w].a); }).join('') + '</div>';
+    h += '<div class="sec"><h3>Leistung nach Lernbereichen</h3>' + Object.keys(WL.AREAS).map(function (a) { return bar(WL.AREAS[a], state.areaStats[a].c, state.areaStats[a].a); }).join('') + '<p class="note">Gewertet wird jeweils der erste Lösungsversuch.</p></div>';
+    h += '<div class="sec"><h3>Erkennbare Schwierigkeiten</h3>' + (weak.length ? '<table class="list"><tr><th>Thema</th><th>Zahlenraum</th><th>Letzte Versuche</th></tr>' + weak.map(function (x) { return '<tr><td>' + WL.TYPE_INFO[x.type].name + '</td><td>bis ' + fmt(WL.WORLDS[x.w].max) + '</td><td>' + Math.round(x.rate * 100) + ' % richtig</td></tr>'; }).join('') + '</table><p class="note">Diese Themen werden in den großen Aufträgen und in „Wichtels Wiederholung“ automatisch häufiger geübt.</p>' : '<p class="note">Aktuell keine auffälligen Schwierigkeiten (Grundlage: die letzten bis zu 8 Versuche je Thema und Zahlenraum, ab 3 Versuchen).</p>') + '</div>';
+    var tk = Object.keys(state.typeStats).sort();
+    h += '<div class="sec"><h3>Bereits trainierte Themen</h3>' + (tk.length ? '<table class="list"><tr><th>Thema</th><th>Zahlenraum</th><th>Aufgaben</th><th>Quote</th></tr>' + tk.map(function (k) { var p = k.split(':'), s = state.typeStats[k]; return '<tr><td>' + WL.TYPE_INFO[p[1]].name + '</td><td>bis ' + fmt(WL.WORLDS[+p[0]].max) + '</td><td>' + s.a + '</td><td>' + pct(s.c, s.a) + ' %</td></tr>'; }).join('') + '</table>' : '<p class="note">Noch keine Aufgaben bearbeitet.</p>') + '</div>';
+    h += '<div class="sec"><h3>Missionen</h3><table class="list"><tr><th>Welt</th><th>Mission</th><th>Beste Wertung</th><th>Gespielt</th></tr>';
+    for (var w = 0; w < 4; w++) for (var m = 0; m < 7; m++) { var r = state.missions[missionKey(w, m)]; if (r) h += '<tr><td>' + WL.WORLDS[w].name + '</td><td>' + MNAMES[w][m] + '</td><td>' + starsTxt(r.best) + '</td><td>' + r.plays + '×</td></tr>'; }
+    h += '</table></div>';
+    h += '<div class="sec"><h3>Letzte Spielrunden</h3><table class="list"><tr><th>Datum</th><th>Runde</th><th>1. Versuch richtig</th></tr>' + state.history.slice(-15).reverse().map(function (x) { return '<tr><td>' + new Date(x.d).toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' }) + '</td><td>' + esc(x.title) + '</td><td>' + x.ok + '/' + x.n + '</td></tr>'; }).join('') + '</table></div>';
+    h += '<div class="sec"><h3>Daten (nur auf diesem iPad)</h3><p class="note">Der Spielstand wird ausschließlich lokal in diesem Browser gespeichert – nach jeder Antwort automatisch. Zuletzt gespeichert: ' + new Date(state.updated).toLocaleString('de-DE') + (storageOK ? '' : ' <b style="color:#c0392b">– Achtung: Speichern ist fehlgeschlagen (Privatmodus?).</b>') + '</p>' +
+      (standalone ? '' : '<p class="note">💡 <b>Tipp:</b> Starte das Spiel über das Icon auf dem Home-Bildschirm (Teilen ➜ „Zum Home-Bildschirm“). Dann bleibt der Spielstand dauerhaft erhalten. Achtung: Safari-Tab und Home-Bildschirm-App haben getrennte Speicher – ein Spielstand lässt sich per Export/Import übertragen.</p>') +
+      '<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px"><button class="btn primary" data-act="export">⬇️ Lernstand exportieren (JSON)</button><button class="btn" data-act="import">⬆️ Lernstand importieren</button><button class="btn" data-act="rename">✏️ Name ändern</button><button class="btn red" data-act="reset">🗑️ Alles zurücksetzen</button></div>' +
+      '<input type="file" id="fileIn" accept="application/json,.json" style="display:none"></div>';
+    app.innerHTML = h + '</div></div>';
+    document.getElementById('fileIn').addEventListener('change', onImportFile);
+  }
+  function doExport() {
+    var data = JSON.parse(JSON.stringify(state)); data.active = null; data.exportedAt = new Date().toISOString();
+    var json = JSON.stringify(data, null, 2), fname = 'wichtelwerkstatt-lernstand-' + new Date().toISOString().slice(0, 10) + '.json';
+    var blob = new Blob([json], { type: 'application/json' });
+    try {
+      var file = new File([blob], fname, { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], title: 'Wichtelwerkstatt Lernstand' }).catch(function (e) { if (e && e.name !== 'AbortError') download(blob, fname); });
+        return;
+      }
+    } catch (e) { }
+    download(blob, fname);
+  }
+  function download(blob, fname) {
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = fname; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 2000);
+    modal('<h2>Export gestartet</h2><p>Die Datei „' + fname + '“ wird gespeichert (auf dem iPad meist im Ordner „Downloads“ der Dateien-App).</p>', [['OK', null, 'primary']]);
+  }
+  function onImportFile(e) {
+    var f = e.target.files && e.target.files[0]; e.target.value = '';
+    if (!f) return;
+    if (f.size > 2000000) return modal('<h2>Import nicht möglich</h2><p>Die Datei ist zu groß für einen Spielstand.</p>', [['OK', null, 'primary']]);
+    var rd = new FileReader();
+    rd.onload = function () {
+      var obj, v;
+      try { obj = JSON.parse(rd.result); } catch (err) { return modal('<h2>Import nicht möglich</h2><p>Die Datei ist keine gültige JSON-Datei. Der bisherige Spielstand bleibt unverändert.</p>', [['OK', null, 'primary']]); }
+      v = validate(obj);
+      if (typeof v === 'string') return modal('<h2>Import nicht möglich</h2><p>' + esc(v) + '</p><p>Der bisherige Spielstand bleibt unverändert.</p>', [['OK', null, 'primary']]);
+      modal('<h2>Spielstand überschreiben?</h2><p>Importiert wird: <b>' + esc(v.name || 'ohne Namen') + '</b>, ' + v.stars + ' Sterne, ' + Object.keys(v.missions).length + ' Missionen, ' + v.tasks + ' Aufgaben.</p><p>Der aktuelle Spielstand (' + state.stars + ' Sterne) wird dabei <b>ersetzt</b>. Tipp: Vorher exportieren.</p>',
+        [['Abbrechen', null, ''], ['Ja, importieren', function () { state = v; save(); modal('<h2>Import erfolgreich ✅</h2>', [['OK', null, 'primary']]); rParents(); }, 'red']]);
+    };
+    rd.onerror = function () { modal('<h2>Import nicht möglich</h2><p>Die Datei konnte nicht gelesen werden.</p>', [['OK', null, 'primary']]); };
+    rd.readAsText(f);
+  }
+  function modal(html, buttons) {
+    var bg = document.createElement('div'); bg.className = 'modalbg';
+    bg.innerHTML = '<div class="modal">' + html + '<div class="row">' + buttons.map(function (b, i) { return '<button class="btn ' + (b[2] || '') + '" data-mi="' + i + '">' + b[0] + '</button>'; }).join('') + '</div></div>';
+    document.body.appendChild(bg);
+    bg.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-mi]'); if (!b) return;
+      var fn = buttons[+b.getAttribute('data-mi')][1];
+      if (fn && fn(bg) === false) return;
+      bg.remove();
+    });
+    return bg;
+  }
+  function parentGate() {
+    var a = 12 + Math.floor(Math.random() * 8), b = 13 + Math.floor(Math.random() * 7);
+    modal('<h2>🔒 Elternbereich</h2><p>Bitte löse die Aufgabe: <b>' + a + ' × ' + b + ' = ?</b></p><input id="gateIn" inputmode="numeric" pattern="[0-9]*" autocomplete="off"><p id="gateMsg" class="note"></p>',
+      [['Abbrechen', null, ''], ['Öffnen', function (bg) {
+        var v = parseInt(document.getElementById('gateIn').value, 10);
+        if (v === a * b) { ui.screen = 'parents'; render(); return true; }
+        document.getElementById('gateMsg').textContent = 'Leider falsch.'; return false;
+      }, 'primary']]);
+  }
+
+  /* ---------- Steuerung ---------- */
+  function render() {
+    switch (ui.screen) {
+      case 'intro': return rIntro();
+      case 'hub': return rHub();
+      case 'world': return rWorld();
+      case 'mintro': return rMissionIntro();
+      case 'play': return rPlay();
+      case 'result': return rResult();
+      case 'village': return rVillage();
+      case 'album': return rAlbum();
+      case 'training': return rTraining();
+      case 'parents': return rParents();
+    }
+  }
+  function keyIn(d) {
+    var t = cur(); if (!t || ui.phase !== 'answer') return;
+    if (t.kind === 'input') { if (ui.input.length >= 7) return; ui.input = (ui.input === '0' ? '' : ui.input) + d; }
+    else if (t.kind === 'multi' || t.kind === 'table') {
+      var n = t.kind === 'multi' ? t.hidden.length : t.cols.length, curv = ui.inputs[ui.act] || '';
+      if (t.kind === 'table') { ui.inputs[ui.act] = String(d); if (ui.act < n - 1) ui.act++; }
+      else { if (curv.length >= 7) return; ui.inputs[ui.act] = (curv === '0' ? '' : curv) + d; }
+      for (var i = 0; i < n; i++) if (ui.inputs[i] === undefined) ui.inputs[i] = '';
+    }
+    sfx.tap(); rPlay();
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-act]'); if (!el || el.disabled) return;
+    var act = el.getAttribute('data-act'), t;
+    switch (act) {
+      case 'sound': state.sound = !state.sound; save(); render(); break;
+      case 'hub': ui.screen = 'hub'; render(); break;
+      case 'introGo': var nm = (document.getElementById('nameIn').value || '').trim().slice(0, 20); state.name = nm; state.introDone = true; save(); ui.screen = 'hub'; render(); sfx.ok(); break;
+      case 'world': var w = +el.getAttribute('data-w'); if (w >= state.worldsUnlocked) { modal('<h2>🔒 Noch verschlossen</h2><p>Schließe zuerst den großen Auftrag in „' + WL.WORLDS[w - 1].name + '“ ab, dann öffnet sich diese Welt!</p>', [['OK', null, 'primary']]); break; } ui.w = w; ui.screen = 'world'; render(); break;
+      case 'toworld': ui.w = +el.getAttribute('data-w'); ui.screen = 'world'; render(); break;
+      case 'mission': var m = +el.getAttribute('data-m'); if (!mUnlocked(ui.w, m)) { modal('<h2>🔒 Noch verschlossen</h2><p>Schaffe zuerst Mission ' + m + ', dann geht es hier weiter.</p>', [['OK', null, 'primary']]); break; }
+        if (state.active) { modal('<h2>Laufende Mission</h2><p>Du hast noch „' + esc(state.active.title) + '“ offen. Möchtest du sie abbrechen und eine neue starten?</p>', [['Nein', null, ''], ['Ja, neu starten', function () { state.active = null; ui.m = m; ui.screen = 'mintro'; render(); }, 'primary']]); break; }
+        ui.m = m; ui.screen = 'mintro'; render(); break;
+      case 'backworld': ui.screen = 'world'; render(); break;
+      case 'go': startMission(ui.w, ui.m); break;
+      case 'resume': if (state.active) { resetTaskUI(); ui.bubble = 'Weiter geht’s! Wir sind bei Aufgabe ' + (state.active.idx + 1) + '.'; ui.screen = 'play'; render(); } break;
+      case 'pause': modal('<h2>⏸ Pause</h2><p>Dein Fortschritt ist gespeichert. Du kannst die Mission später auf der Karte fortsetzen.</p>', [['Weiterspielen', null, 'primary'], ['Zur Karte', function () { ui.screen = 'hub'; render(); }, '']]); break;
+      case 'key': keyIn(+el.getAttribute('data-k')); break;
+      case 'del': t = cur(); if (!t || ui.phase !== 'answer') break; if (t.kind === 'input') ui.input = ui.input.slice(0, -1); else ui.inputs[ui.act] = (ui.inputs[ui.act] || '').slice(0, -1); rPlay(); break;
+      case 'clr': t = cur(); if (!t || ui.phase !== 'answer') break; if (t.kind === 'input') ui.input = ''; else ui.inputs[ui.act] = ''; rPlay(); break;
+      case 'field': if (ui.phase === 'answer') { ui.act = +el.getAttribute('data-i'); rPlay(); } break;
+      case 'choose': ui.sel = +el.getAttribute('data-v'); submit(ui.sel); break;
+      case 'cmp': ui.sel = el.getAttribute('data-v'); submit(ui.sel); break;
+      case 'put': if (ui.phase === 'answer') { ui.placed.push(+el.getAttribute('data-i')); sfx.tap(); rPlay(); } break;
+      case 'unput': if (ui.phase === 'answer') { ui.placed.splice(+el.getAttribute('data-k'), 1); rPlay(); } break;
+      case 'check': t = cur(); if (t && answerReady(t)) submit(getAnswer(t)); break;
+      case 'retry': ui.phase = 'answer'; ui.mood = 'normal'; ui.sel = null; if (cur().kind === 'sort') ui.placed = []; rPlay(); break;
+      case 'next': next(); break;
+      case 'hint': t = cur(); ui.bubble = '💡 ' + WL.hint(t); ui.bcls = ''; ui.mood = 'normal'; rPlay(); break;
+      case 'open': ui.opened = true; sfx.win(); render(); var rc = el.getBoundingClientRect(); burst(rc.left + rc.width / 2, rc.top + rc.height / 2, ['🎉', '✨', '⭐']); break;
+      case 'again': startMission(ui.result.w, ui.result.m); break;
+      case 'nextm': ui.w = ui.result.w; ui.m = ui.result.m + 1; ui.screen = 'mintro'; render(); break;
+      case 'village': ui.screen = 'village'; render(); break;
+      case 'album': ui.screen = 'album'; render(); break;
+      case 'training': ui.screen = 'training'; render(); break;
+      case 'tw': ui.tw = +el.getAttribute('data-w'); render(); break;
+      case 'train': if (state.active) { modal('<h2>Laufende Mission</h2><p>„' + esc(state.active.title) + '“ ist noch offen. Abbrechen und Training starten?</p>', [['Nein', null, ''], ['Ja', function () { startTraining(el.getAttribute('data-a')); }, 'primary']]); break; } startTraining(el.getAttribute('data-a')); break;
+      case 'review': if (state.active) { modal('<h2>Laufende Mission</h2><p>„' + esc(state.active.title) + '“ ist noch offen. Abbrechen und Wiederholung starten?</p>', [['Nein', null, ''], ['Ja', function () { startReview(); }, 'primary']]); break; } startReview(); break;
+      case 'parents': parentGate(); break;
+      case 'export': doExport(); break;
+      case 'import': document.getElementById('fileIn').click(); break;
+      case 'rename': modal('<h2>Name ändern</h2><input id="renIn" maxlength="20" value="' + esc(state.name) + '">', [['Abbrechen', null, ''], ['Speichern', function () { state.name = document.getElementById('renIn').value.trim().slice(0, 20); save(); rParents(); }, 'primary']]); break;
+      case 'reset': modal('<h2>Wirklich alles löschen?</h2><p>Alle Sterne, Missionen, Sticker und Statistiken auf diesem iPad werden gelöscht. Tipp: Vorher exportieren.</p>', [['Abbrechen', null, ''], ['Endgültig löschen', function () { state = defaultState(); save(); ui.screen = 'intro'; render(); }, 'red']]); break;
+    }
+  });
+
+  // Hardware-Tastatur (z. B. Magic Keyboard)
+  document.addEventListener('keydown', function (e) {
+    if (ui.screen !== 'play' || document.querySelector('.modalbg')) return;
+    if (/^[0-9]$/.test(e.key)) keyIn(+e.key);
+    else if (e.key === 'Backspace') { var t = cur(); if (t && ui.phase === 'answer') { if (t.kind === 'input') ui.input = ui.input.slice(0, -1); else ui.inputs[ui.act] = (ui.inputs[ui.act] || '').slice(0, -1); rPlay(); } }
+    else if (e.key === 'Enter') { var b = document.querySelector('.actions .btn:not([disabled]):last-child'); if (b) b.click(); }
+  });
+
+  if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
+    try { navigator.serviceWorker.register('sw.js').catch(function () { }); } catch (e) { }
+  }
+  makeSnow();
+  window.__wichtel = { get state() { return state; }, ui: ui, render: render }; // für Tests
+  render();
+})();
+
+</script>
+</body>
+</html>
